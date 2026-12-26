@@ -1,0 +1,81 @@
+
+{
+  "taxonomy_version": "1.0",
+  "repository": "microsoft/vscode",
+  "categories": {
+    "component": [
+      "agents-window",
+      "agent-host",
+      "agent-sandbox",
+      "chat",
+      "chat-input",
+      "chat-response",
+      "chat-customizations",
+      "editor-find",
+      "editor-gpu",
+      "editor-comments",
+      "error-list",
+      "workbench-views",
+      "workbench-welcome",
+      "webview",
+      "sessions-list",
+      "keybindings",
+      "user-profiles",
+      "remote-tunnel",
+      "notebook-commands",
+      "automations",
+      "file-watcher",
+      "list-widget"
+    ],
+    "issue_type": [
+      "bug"
+    ],
+    "workflow_status": [
+      "insiders-released",
+      "verified",
+      "confirmed",
+      "candidate",
+      "new release",
+      "important",
+      "info-needed",
+      "~requires-ui-validation",
+      "~verification-steps-needed",
+      "~version-info-needed"
+    ],
+    "platform_environment": [
+      "linux",
+      "windows",
+      "macos",
+      "wsl",
+      "snap",
+      "containers"
+    ],
+    "symptom_or_quality": [
+      "perf",
+      "freeze-slow-crash-leak",
+      "regression",
+      "accessibility",
+      "ux"
+    ],
+    "packaging_or_release": [
+      "packaging",
+      "install-update"
+    ],
+    "review_required": [
+      "server",
+      "gpu",
+      "comments",
+      "duplicate",
+      "*duplicate",
+      "~spam"
+    ]
+  },
+  "classification_policy": {
+    "unknown_labels": "review_required",
+    "do_not_infer_team_ownership_from_labels": true,
+    "do_not_use_workflow_labels_as_components": true,
+    "do_not_use_platform_labels_as_components": true,
+    "component_labels_require_path_correlation_review": true,
+    "minimum_issue_support_for_automatic_mapping": 10
+  }
+}

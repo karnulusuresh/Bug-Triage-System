@@ -1,0 +1,118 @@
+{
+  "mapping_version": "1.0",
+  "repository": "microsoft/vscode",
+  "source": "Phase 1B.5 pilot correlation audit",
+  "sample_size": 78,
+  "mapping_policy": {
+    "mapping_is_provisional": true,
+    "minimum_support_for_automatic_routing": 10,
+    "low_support_labels_require_review": true,
+    "multiple_paths_per_component_allowed": true,
+    "paths_are_repository_areas_not_team_assignments": true
+  },
+  "components": {
+    "agent_host": {
+      "labels": [
+        "agent-host"
+      ],
+      "paths": [
+        {
+          "prefix": "src/vs/platform",
+          "supporting_issues": 5,
+          "support_percentage": 100.0,
+          "confidence": "low"
+        },
+        {
+          "prefix": "src/vs/workbench",
+          "supporting_issues": 2,
+          "support_percentage": 40.0,
+          "confidence": "low"
+        },
+        {
+          "prefix": "src/vs/sessions",
+          "supporting_issues": 1,
+          "support_percentage": 20.0,
+          "confidence": "low"
+        }
+      ]
+    },
+    "agents_window": {
+      "labels": [
+        "agents-window"
+      ],
+      "paths": [
+        {
+          "prefix": "src/vs/workbench",
+          "supporting_issues": 5,
+          "support_percentage": 55.56,
+          "confidence": "low"
+        },
+        {
+          "prefix": "src/vs/sessions",
+          "supporting_issues": 5,
+          "support_percentage": 55.56,
+          "confidence": "low"
+        },
+        {
+          "prefix": "src/vs/platform",
+          "supporting_issues": 4,
+          "support_percentage": 44.44,
+          "confidence": "low"
+        }
+      ]
+    },
+    "chat_input": {
+      "labels": [
+        "chat-input"
+      ],
+      "paths": [
+        {
+          "prefix": "src/vs/workbench",
+          "supporting_issues": 2,
+          "support_percentage": 100.0,
+          "confidence": "low"
+        },
+        {
+          "prefix": "src/vs/sessions",
+          "supporting_issues": 1,
+          "support_percentage": 50.0,
+          "confidence": "low"
+        }
+      ]
+    },
+    "editor_gpu": {
+      "labels": [
+        "editor-gpu"
+      ],
+      "paths": [
+        {
+          "prefix": "src/vs/editor",
+          "supporting_issues": 2,
+          "support_percentage": 100.0,
+          "confidence": "low"
+        }
+      ]
+    },
+    "webview": {
+      "labels": [
+        "webview"
+      ],
+      "paths": [
+        {
+          "prefix": "src/vs/workbench",
+          "supporting_issues": 2,
+          "support_percentage": 100.0,
+          "confidence": "low"
+        }
+      ]
+    }
+  },
+  "fallback_paths": [
+    "src/vs/workbench",
+    "src/vs/platform",
+    "src/vs/sessions",
+    "src/vs/editor",
+    "src/vs/base"
+  ],
+  "fallback_policy": "Do not automatically assign a component when evidence is insufficient. Return an unknown or review_required result."
+}

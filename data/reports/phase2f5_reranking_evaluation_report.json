@@ -1,0 +1,73 @@
+{
+    "phase": "2F.5",
+    "evaluation_type": "validation_cross_encoder_reranking",
+    "repository": "microsoft/vscode",
+    "validation_issue_count": 185,
+    "training_corpus_count": 740,
+    "missing_ground_truth": 0,
+    "no_exact_file_matches": 110,
+    "no_subsystem_matches": 27,
+    "empty_queries": 0,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "candidate_k": 20,
+    "top_k": 5,
+    "cross_encoder_batch_size": 16,
+    "exact_file_metrics": {
+        "dense_baseline": {
+            "eligible_queries": 75,
+            "hit_at_5": 0.32,
+            "mrr_at_5": 0.216,
+            "precision_at_5": 0.08533333333333334,
+            "recall_at_5": 0.17609259259259258,
+            "candidate_recall_at_20": 0.3397322320080941,
+            "all_query_count": 185,
+            "eligible_query_coverage": 0.40540540540540543,
+            "hit_at_5_all_queries": 0.12972972972972974
+        },
+        "cross_encoder_reranked": {
+            "eligible_queries": 75,
+            "hit_at_5": 0.28,
+            "mrr_at_5": 0.17200000000000001,
+            "precision_at_5": 0.07200000000000001,
+            "recall_at_5": 0.1376399047950772,
+            "candidate_recall_at_20": 0.3397322320080941,
+            "all_query_count": 185,
+            "eligible_query_coverage": 0.40540540540540543,
+            "hit_at_5_all_queries": 0.11351351351351352
+        }
+    },
+    "subsystem_metrics": {
+        "dense_baseline": {
+            "eligible_queries": 158,
+            "hit_at_5": 0.6835443037974683,
+            "mrr_at_5": 0.43902953586497884,
+            "precision_at_5": 0.27848101265822783,
+            "recall_at_5": 0.08158634902638924,
+            "candidate_recall_at_20": 0.17325916538628575,
+            "all_query_count": 185,
+            "eligible_query_coverage": 0.8540540540540541,
+            "hit_at_5_all_queries": 0.5837837837837838
+        },
+        "cross_encoder_reranked": {
+            "eligible_queries": 158,
+            "hit_at_5": 0.6455696202531646,
+            "mrr_at_5": 0.42067510548523207,
+            "precision_at_5": 0.2518987341772152,
+            "recall_at_5": 0.06935677705392308,
+            "candidate_recall_at_20": 0.17325916538628575,
+            "all_query_count": 185,
+            "eligible_query_coverage": 0.8540540540540541,
+            "hit_at_5_all_queries": 0.5513513513513514
+        }
+    },
+    "limitations": [
+        "Ground truth is used only for scoring.",
+        "Only microsoft/vscode PR file paths are compared.",
+        "Validation issues are never added to the retrieval index.",
+        "Reranking only reorders the top-20 dense candidates.",
+        "File overlap is a proxy for relevance, not semantic equivalence.",
+        "Recall is measured against relevant documents in the 740-document training corpus.",
+        "Cross-encoder scores are ranking scores, not calibrated probabilities."
+    ]
+}

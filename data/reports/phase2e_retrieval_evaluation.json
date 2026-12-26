@@ -1,0 +1,35 @@
+{
+    "evaluation_type": "historical_code_change_overlap",
+    "repository": "microsoft/vscode",
+    "total_evaluation_issues": 163,
+    "missing_ground_truth": 0,
+    "no_exact_file_matches": 84,
+    "no_subsystem_matches": 13,
+    "top_k": 5,
+    "exact_file_metrics": {
+        "eligible_queries": 79,
+        "hit_at_5": 0.16455696202531644,
+        "mrr_at_5": 0.10527426160337552,
+        "precision_at_5": 0.04050632911392405,
+        "recall_at_5": 0.07434342204911824,
+        "all_query_count": 163,
+        "eligible_query_coverage": 0.48466257668711654,
+        "hit_at_5_all_queries": 0.07975460122699386
+    },
+    "subsystem_metrics": {
+        "eligible_queries": 150,
+        "hit_at_5": 0.48,
+        "mrr_at_5": 0.31355555555555553,
+        "precision_at_5": 0.212,
+        "recall_at_5": 0.03203599227890362,
+        "all_query_count": 163,
+        "eligible_query_coverage": 0.9202453987730062,
+        "hit_at_5_all_queries": 0.44171779141104295
+    },
+    "limitations": [
+        "File overlap is a proxy for relevance, not semantic equivalence.",
+        "Ground truth is used only for scoring.",
+        "Only microsoft/vscode PR file paths are compared.",
+        "Evaluation issues are not added to the historical index."
+    ]
+}

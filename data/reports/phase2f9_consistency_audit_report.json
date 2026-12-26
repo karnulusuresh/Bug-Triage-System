@@ -1,0 +1,444 @@
+{
+    "phase": "2F.9",
+    "experiment": "retrieval_consistency_and_robustness_audit",
+    "dataset": {
+        "validation_issues": 185,
+        "ground_truth_records": 185,
+        "training_corpus_documents": 740
+    },
+    "configuration": {
+        "model": "BAAI/bge-small-en-v1.5",
+        "top_k": 5,
+        "tolerance": 0.0001
+    },
+    "ranking_consistency": {
+        "title_only": {
+            "identical": true,
+            "different_issues": [],
+            "count": 0
+        },
+        "title_plus_body": {
+            "identical": true,
+            "different_issues": [],
+            "count": 0
+        }
+    },
+    "recalculated_metrics": {
+        "title_only": {
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.3333333333333333,
+                "mrr_at_5": 0.17644444444444446,
+                "precision_at_5": 0.08800000000000004,
+                "recall_at_5": 0.1575386002886003,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.13513513513513514
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6708860759493671,
+                "mrr_at_5": 0.43322784810126586,
+                "precision_at_5": 0.2645569620253166,
+                "recall_at_5": 0.06570213671117715,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.572972972972973
+            }
+        },
+        "title_plus_body": {
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.32,
+                "mrr_at_5": 0.21600000000000003,
+                "precision_at_5": 0.08533333333333336,
+                "recall_at_5": 0.17609259259259258,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.12972972972972974
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6835443037974683,
+                "mrr_at_5": 0.43902953586497895,
+                "precision_at_5": 0.27848101265822794,
+                "recall_at_5": 0.08159426536650684,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.5837837837837838
+            }
+        }
+    },
+    "historical_metric_comparisons": {
+        "title_only": {
+            "phase2f7": {
+                "exact_file": {
+                    "eligible_queries": {
+                        "current": 75,
+                        "historical": 75,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.3333333333333333,
+                        "historical": 0.3333333333333333,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.17644444444444446,
+                        "historical": 0.17644444444444446,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.08800000000000004,
+                        "historical": 0.08800000000000004,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.1575386002886003,
+                        "historical": 0.1575386002886003,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.40540540540540543,
+                        "historical": 0.40540540540540543,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.13513513513513514,
+                        "historical": 0.13513513513513514,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                },
+                "subsystem": {
+                    "eligible_queries": {
+                        "current": 158,
+                        "historical": 158,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.6708860759493671,
+                        "historical": 0.6772151898734177,
+                        "absolute_difference": 0.006329113924050556,
+                        "status": "MISMATCH"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.43322784810126586,
+                        "historical": 0.4348101265822785,
+                        "absolute_difference": 0.0015822784810126667,
+                        "status": "MISMATCH"
+                    },
+                    "precision_at_5": {
+                        "current": 0.2645569620253166,
+                        "historical": 0.2658227848101267,
+                        "absolute_difference": 0.0012658227848101333,
+                        "status": "MISMATCH"
+                    },
+                    "recall_at_5": {
+                        "current": 0.06570213671117715,
+                        "historical": 0.06576454385910452,
+                        "absolute_difference": 6.240714792736524e-05,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.8540540540540541,
+                        "historical": 0.8540540540540541,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.572972972972973,
+                        "historical": 0.5783783783783784,
+                        "absolute_difference": 0.00540540540540535,
+                        "status": "MISMATCH"
+                    }
+                }
+            },
+            "phase2f8": {
+                "exact_file": {
+                    "eligible_queries": {
+                        "current": 75,
+                        "historical": 75,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.3333333333333333,
+                        "historical": 0.3333333333333333,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.17644444444444446,
+                        "historical": 0.17644444444444446,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.08800000000000004,
+                        "historical": 0.08800000000000004,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.1575386002886003,
+                        "historical": 0.1575386002886003,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.40540540540540543,
+                        "historical": 0.40540540540540543,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.13513513513513514,
+                        "historical": 0.13513513513513514,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                },
+                "subsystem": {
+                    "eligible_queries": {
+                        "current": 158,
+                        "historical": 158,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.6708860759493671,
+                        "historical": 0.6708860759493671,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.43322784810126586,
+                        "historical": 0.43322784810126586,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.2645569620253166,
+                        "historical": 0.2645569620253166,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.06570213671117715,
+                        "historical": 0.06570213671117715,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.8540540540540541,
+                        "historical": 0.8540540540540541,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.572972972972973,
+                        "historical": 0.572972972972973,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                }
+            }
+        },
+        "title_plus_body": {
+            "phase2f7": {
+                "exact_file": {
+                    "eligible_queries": {
+                        "current": 75,
+                        "historical": 75,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.32,
+                        "historical": 0.32,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.21600000000000003,
+                        "historical": 0.21600000000000003,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.08533333333333336,
+                        "historical": 0.08533333333333336,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.17609259259259258,
+                        "historical": 0.17609259259259258,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.40540540540540543,
+                        "historical": 0.40540540540540543,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.12972972972972974,
+                        "historical": 0.12972972972972974,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                },
+                "subsystem": {
+                    "eligible_queries": {
+                        "current": 158,
+                        "historical": 158,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.6835443037974683,
+                        "historical": 0.6835443037974683,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.43902953586497895,
+                        "historical": 0.43902953586497895,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.27848101265822794,
+                        "historical": 0.27848101265822794,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.08159426536650684,
+                        "historical": 0.0815863490263892,
+                        "absolute_difference": 7.916340117639087e-06,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.8540540540540541,
+                        "historical": 0.8540540540540541,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.5837837837837838,
+                        "historical": 0.5837837837837838,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                }
+            },
+            "phase2f8": {
+                "exact_file": {
+                    "eligible_queries": {
+                        "current": 75,
+                        "historical": 75,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.32,
+                        "historical": 0.32,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.21600000000000003,
+                        "historical": 0.21600000000000003,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.08533333333333336,
+                        "historical": 0.08533333333333336,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.17609259259259258,
+                        "historical": 0.17609259259259258,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.40540540540540543,
+                        "historical": 0.40540540540540543,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.12972972972972974,
+                        "historical": 0.12972972972972974,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                },
+                "subsystem": {
+                    "eligible_queries": {
+                        "current": 158,
+                        "historical": 158,
+                        "absolute_difference": 0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5": {
+                        "current": 0.6835443037974683,
+                        "historical": 0.6835443037974683,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "mrr_at_5": {
+                        "current": 0.43902953586497895,
+                        "historical": 0.43902953586497895,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "precision_at_5": {
+                        "current": 0.27848101265822794,
+                        "historical": 0.27848101265822794,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "recall_at_5": {
+                        "current": 0.08159426536650684,
+                        "historical": 0.08159426536650684,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "eligible_query_coverage": {
+                        "current": 0.8540540540540541,
+                        "historical": 0.8540540540540541,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    },
+                    "hit_at_5_all_queries": {
+                        "current": 0.5837837837837838,
+                        "historical": 0.5837837837837838,
+                        "absolute_difference": 0.0,
+                        "status": "PASS"
+                    }
+                }
+            }
+        }
+    },
+    "checks": {
+        "title_only_ranking_deterministic": true,
+        "title_plus_body_ranking_deterministic": true,
+        "historical_metrics_match": false
+    },
+    "overall_status": "REVIEW",
+    "limitations": [
+        "Historical Phase 2F.7 and 2F.8 per-issue rankings were not saved, so historical ranking identity cannot be verified.",
+        "This audit checks repeated-run determinism and aggregate metric reproducibility."
+    ]
+}

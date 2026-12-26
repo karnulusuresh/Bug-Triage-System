@@ -1,0 +1,29 @@
+{
+    "phase": "2B",
+    "status": "PASS",
+    "model": "BAAI/bge-small-en-v1.5",
+    "document_count": 925,
+    "embedding_dimension": 384,
+    "embedding_shape": [
+        925,
+        384
+    ],
+    "batch_size": 32,
+    "normalized": true,
+    "generation_time_seconds": 349.33,
+    "embedding_norm_min": 0.9999998807907104,
+    "embedding_norm_max": 1.0000001192092896,
+    "embedding_norm_mean": 1.0,
+    "embedding_file": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\historical_embeddings.npy",
+    "metadata_file": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\historical_embedding_metadata.jsonl",
+    "evaluation_data_loaded": false,
+    "checks": {
+        "record_count_matches": true,
+        "embedding_dimension_valid": true,
+        "all_values_finite": true,
+        "embeddings_normalized": true,
+        "no_zero_embeddings": true,
+        "unique_document_ids": true
+    },
+    "failed_checks": []
+}

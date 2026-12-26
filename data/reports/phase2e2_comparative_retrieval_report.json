@@ -1,0 +1,83 @@
+{
+    "evaluation_type": "comparative_historical_code_change_overlap",
+    "repository": "microsoft/vscode",
+    "total_evaluation_issues": 163,
+    "processed_queries": 161,
+    "missing_ground_truth": 0,
+    "issues_without_vscode_files": 2,
+    "no_exact_file_matches": 84,
+    "no_subsystem_matches": 13,
+    "top_k": 5,
+    "candidate_k": 100,
+    "rrf_k": 60,
+    "methods": {
+        "dense": {
+            "exact_file_metrics": {
+                "eligible_queries": 79,
+                "eligible_query_coverage": 0.48466257668711654,
+                "hit_at_5": 0.16455696202531644,
+                "hit_at_5_all_queries": 0.07975460122699386,
+                "mrr_at_5": 0.10527426160337552,
+                "precision_at_5": 0.04050632911392405,
+                "recall_at_5": 0.07434342204911824
+            },
+            "subsystem_metrics": {
+                "eligible_queries": 150,
+                "eligible_query_coverage": 0.9202453987730062,
+                "hit_at_5": 0.48,
+                "hit_at_5_all_queries": 0.44171779141104295,
+                "mrr_at_5": 0.31355555555555553,
+                "precision_at_5": 0.212,
+                "recall_at_5": 0.03203599227890362
+            }
+        },
+        "sparse": {
+            "exact_file_metrics": {
+                "eligible_queries": 79,
+                "eligible_query_coverage": 0.48466257668711654,
+                "hit_at_5": 0.10126582278481013,
+                "hit_at_5_all_queries": 0.049079754601226995,
+                "mrr_at_5": 0.06329113924050633,
+                "precision_at_5": 0.027848101265822787,
+                "recall_at_5": 0.059883154819863685
+            },
+            "subsystem_metrics": {
+                "eligible_queries": 150,
+                "eligible_query_coverage": 0.9202453987730062,
+                "hit_at_5": 0.44,
+                "hit_at_5_all_queries": 0.4049079754601227,
+                "mrr_at_5": 0.28633333333333333,
+                "precision_at_5": 0.152,
+                "recall_at_5": 0.039742832336118195
+            }
+        },
+        "hybrid": {
+            "exact_file_metrics": {
+                "eligible_queries": 79,
+                "eligible_query_coverage": 0.48466257668711654,
+                "hit_at_5": 0.10126582278481013,
+                "hit_at_5_all_queries": 0.049079754601226995,
+                "mrr_at_5": 0.05527426160337552,
+                "precision_at_5": 0.027848101265822787,
+                "recall_at_5": 0.059883154819863685
+            },
+            "subsystem_metrics": {
+                "eligible_queries": 150,
+                "eligible_query_coverage": 0.9202453987730062,
+                "hit_at_5": 0.47333333333333333,
+                "hit_at_5_all_queries": 0.43558282208588955,
+                "mrr_at_5": 0.309,
+                "precision_at_5": 0.192,
+                "recall_at_5": 0.037646171773695045
+            }
+        }
+    },
+    "limitations": [
+        "File overlap is a proxy for relevance, not semantic equivalence.",
+        "Ground truth is used only for evaluation scoring.",
+        "Only microsoft/vscode PR file paths are compared.",
+        "Evaluation issues are not added to the historical index.",
+        "Recall is a proxy based on historical code-change overlap.",
+        "GitHub issue and PR data do not establish actual internal team ownership."
+    ]
+}

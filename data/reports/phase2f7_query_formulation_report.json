@@ -1,0 +1,94 @@
+{
+    "phase": "2F.7",
+    "experiment": "query_formulation_comparison",
+    "validation_issue_count": 185,
+    "ground_truth_count": 185,
+    "training_corpus_count": 740,
+    "top_k": 5,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "retrieval_method": "dense_faiss",
+    "missing_ground_truth": 0,
+    "no_exact_file_matches": 110,
+    "no_subsystem_matches": 27,
+    "results": {
+        "title_only": {
+            "empty_query_count": 0,
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.3333333333333333,
+                "mrr_at_5": 0.17644444444444446,
+                "precision_at_5": 0.08800000000000004,
+                "recall_at_5": 0.1575386002886003,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.13513513513513514
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6772151898734177,
+                "mrr_at_5": 0.4348101265822785,
+                "precision_at_5": 0.2658227848101267,
+                "recall_at_5": 0.06576454385910452,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.5783783783783784
+            }
+        },
+        "body_only": {
+            "empty_query_count": 0,
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.21333333333333335,
+                "mrr_at_5": 0.14377777777777778,
+                "precision_at_5": 0.056,
+                "recall_at_5": 0.11008939974457216,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.08648648648648649
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.5822784810126582,
+                "mrr_at_5": 0.35654008438818585,
+                "precision_at_5": 0.21772151898734177,
+                "recall_at_5": 0.059487488441431695,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.4972972972972973
+            }
+        },
+        "title_plus_body": {
+            "empty_query_count": 0,
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.32,
+                "mrr_at_5": 0.21600000000000003,
+                "precision_at_5": 0.08533333333333336,
+                "recall_at_5": 0.17609259259259258,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.12972972972972974
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6835443037974683,
+                "mrr_at_5": 0.43902953586497895,
+                "precision_at_5": 0.27848101265822794,
+                "recall_at_5": 0.0815863490263892,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.5837837837837838
+            }
+        }
+    },
+    "methodology": {
+        "title_only": "GitHub issue title",
+        "body_only": "GitHub issue body",
+        "title_plus_body": "GitHub issue title and body",
+        "ground_truth_used_for_retrieval": false,
+        "validation_issues_added_to_corpus": false,
+        "same_faiss_index_for_all_strategies": true,
+        "same_relevance_definitions": true
+    },
+    "limitations": [
+        "File overlap is a proxy for relevance, not semantic equivalence.",
+        "Subsystem overlap is a coarse-grained relevance proxy.",
+        "Only microsoft/vscode pull request file paths are compared.",
+        "Recall denominator is the number of relevant training documents.",
+        "The three strategies use the same embedding model and index."
+    ]
+}

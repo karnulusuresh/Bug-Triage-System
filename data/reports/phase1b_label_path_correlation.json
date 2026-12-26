@@ -1,0 +1,1427 @@
+{
+    "audit_name": "Phase 1B.5 - Label Path Correlation",
+    "accepted_issues": 78,
+    "total_changed_files": 433,
+    "missing_file_paths": 0,
+    "path_prefix_depth": 3,
+    "overall_path_frequency": {
+        "src/vs/workbench": 227,
+        "src/vs/platform": 95,
+        "src/vs/sessions": 64,
+        "src/vs/editor": 11,
+        "src/vs/base": 9,
+        "extensions/markdown-language-features/markdown-editor-src": 3,
+        "extensions/markdown-language-features/src": 2,
+        "resources/linux/snap": 2,
+        "package.json": 2,
+        "src/bootstrap-fork.ts": 1,
+        "build/lib/stylelint": 1,
+        "extensions/markdown-language-features/schemas": 1,
+        "extensions/markdown-language-features/scripts": 1,
+        ".nvmrc": 1,
+        "build/azure-pipelines/linux": 1,
+        "build/azure-pipelines/win32": 1,
+        "build/checksums/chromium.txt": 1,
+        "build/checksums/electron.txt": 1,
+        "build/checksums/nodejs.txt": 1,
+        "build/linux/debian": 1,
+        "build/linux/dependencies-generator.ts": 1,
+        "build/linux/rpm": 1,
+        "cgmanifest.json": 1,
+        "remote/package.json": 1,
+        "src/mainImpl.ts": 1,
+        "src/vs/code": 1,
+        "test/unit/electron": 1
+    },
+    "label_frequencies": {
+        "insiders-released": 78,
+        "bug": 78,
+        "verified": 39,
+        "agents-window": 9,
+        "agent-host": 5,
+        "new release": 4,
+        "accessibility": 4,
+        "freeze-slow-crash-leak": 4,
+        "confirmed": 4,
+        "perf": 3,
+        "linux": 3,
+        "webview": 2,
+        "chat-input": 2,
+        "containers": 2,
+        "snap": 2,
+        "editor-gpu": 2,
+        "chat-response": 1,
+        "editor-find": 1,
+        "error-list": 1,
+        "workbench-views": 1,
+        "remote-tunnel": 1,
+        "user-profiles": 1,
+        "keybindings": 1,
+        "sessions-list": 1,
+        "chat": 1,
+        "agent-sandbox": 1,
+        "workbench-welcome": 1,
+        "ux": 1,
+        "list-widget": 1,
+        "server": 1,
+        "file-watcher": 1,
+        "chat-customizations": 1,
+        "automations": 1,
+        "comments": 1,
+        "gpu": 1,
+        "packaging": 1,
+        "install-update": 1,
+        "macos": 1,
+        "editor-comments": 1,
+        "model-picker": 1,
+        "regression": 1
+    },
+    "label_path_correlations": {
+        "accessibility": {
+            "issue_count": 4,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 4,
+                    "supporting_files": 10,
+                    "label_issue_count": 4,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/base",
+                    "supporting_issues": 3,
+                    "supporting_files": 6,
+                    "label_issue_count": 4,
+                    "support_percentage": 75.0
+                },
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                }
+            ]
+        },
+        "agent-host": {
+            "issue_count": 5,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 5,
+                    "supporting_files": 31,
+                    "label_issue_count": 5,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 2,
+                    "supporting_files": 13,
+                    "label_issue_count": 5,
+                    "support_percentage": 40.0
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 5,
+                    "support_percentage": 20.0
+                }
+            ]
+        },
+        "agent-sandbox": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 4,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "agents-window": {
+            "issue_count": 9,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 5,
+                    "supporting_files": 13,
+                    "label_issue_count": 9,
+                    "support_percentage": 55.56
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 5,
+                    "supporting_files": 12,
+                    "label_issue_count": 9,
+                    "support_percentage": 55.56
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 4,
+                    "supporting_files": 21,
+                    "label_issue_count": 9,
+                    "support_percentage": 44.44
+                },
+                {
+                    "path_prefix": "build/lib/stylelint",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 9,
+                    "support_percentage": 11.11
+                }
+            ]
+        },
+        "automations": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 6,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "bug": {
+            "issue_count": 78,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 60,
+                    "supporting_files": 227,
+                    "label_issue_count": 78,
+                    "support_percentage": 76.92
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 28,
+                    "supporting_files": 64,
+                    "label_issue_count": 78,
+                    "support_percentage": 35.9
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 15,
+                    "supporting_files": 95,
+                    "label_issue_count": 78,
+                    "support_percentage": 19.23
+                },
+                {
+                    "path_prefix": "src/vs/base",
+                    "supporting_issues": 5,
+                    "supporting_files": 9,
+                    "label_issue_count": 78,
+                    "support_percentage": 6.41
+                },
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 4,
+                    "supporting_files": 11,
+                    "label_issue_count": 78,
+                    "support_percentage": 5.13
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/markdown-editor-src",
+                    "supporting_issues": 2,
+                    "supporting_files": 3,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/src",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/lib/stylelint",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/schemas",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/scripts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/linux",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/debian",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/dependencies-generator.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/rpm",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "remote/package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/electron.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/chromium.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/mainImpl.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/vs/code",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/nodejs.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "test/unit/electron",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "cgmanifest.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/win32",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": ".nvmrc",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                }
+            ]
+        },
+        "chat": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "chat-customizations": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 9,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 5,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "chat-input": {
+            "issue_count": 2,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 2,
+                    "supporting_files": 16,
+                    "label_issue_count": 2,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 2,
+                    "support_percentage": 50.0
+                }
+            ]
+        },
+        "chat-response": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 11,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "comments": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 5,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "confirmed": {
+            "issue_count": 4,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 2,
+                    "supporting_files": 4,
+                    "label_issue_count": 4,
+                    "support_percentage": 50.0
+                },
+                {
+                    "path_prefix": "src/vs/base",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                },
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                }
+            ]
+        },
+        "containers": {
+            "issue_count": 2,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 2,
+                    "supporting_files": 8,
+                    "label_issue_count": 2,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 4,
+                    "label_issue_count": 2,
+                    "support_percentage": 50.0
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 2,
+                    "support_percentage": 50.0
+                }
+            ]
+        },
+        "editor-comments": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "editor-find": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "editor-gpu": {
+            "issue_count": 2,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 2,
+                    "supporting_files": 7,
+                    "label_issue_count": 2,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 2,
+                    "support_percentage": 50.0
+                }
+            ]
+        },
+        "error-list": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "file-watcher": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "freeze-slow-crash-leak": {
+            "issue_count": 4,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 3,
+                    "supporting_files": 14,
+                    "label_issue_count": 4,
+                    "support_percentage": 75.0
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                },
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                }
+            ]
+        },
+        "gpu": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "insiders-released": {
+            "issue_count": 78,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 60,
+                    "supporting_files": 227,
+                    "label_issue_count": 78,
+                    "support_percentage": 76.92
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 28,
+                    "supporting_files": 64,
+                    "label_issue_count": 78,
+                    "support_percentage": 35.9
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 15,
+                    "supporting_files": 95,
+                    "label_issue_count": 78,
+                    "support_percentage": 19.23
+                },
+                {
+                    "path_prefix": "src/vs/base",
+                    "supporting_issues": 5,
+                    "supporting_files": 9,
+                    "label_issue_count": 78,
+                    "support_percentage": 6.41
+                },
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 4,
+                    "supporting_files": 11,
+                    "label_issue_count": 78,
+                    "support_percentage": 5.13
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/markdown-editor-src",
+                    "supporting_issues": 2,
+                    "supporting_files": 3,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/src",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/lib/stylelint",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/schemas",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/scripts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/linux",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/debian",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/dependencies-generator.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/linux/rpm",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "remote/package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/electron.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/chromium.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/mainImpl.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "src/vs/code",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/checksums/nodejs.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "test/unit/electron",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "cgmanifest.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/win32",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                },
+                {
+                    "path_prefix": ".nvmrc",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 78,
+                    "support_percentage": 1.28
+                }
+            ]
+        },
+        "install-update": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 8,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/linux",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/debian",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/dependencies-generator.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/rpm",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "remote/package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/electron.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/chromium.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/mainImpl.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/code",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/nodejs.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "test/unit/electron",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "cgmanifest.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/win32",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": ".nvmrc",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "keybindings": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "linux": {
+            "issue_count": 3,
+            "path_associations": [
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 3,
+                    "support_percentage": 66.67
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 3,
+                    "support_percentage": 33.33
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 3,
+                    "support_percentage": 33.33
+                }
+            ]
+        },
+        "list-widget": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/base",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "macos": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 8,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/linux",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/debian",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/dependencies-generator.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/linux/rpm",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "remote/package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/electron.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/chromium.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/mainImpl.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/code",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/checksums/nodejs.txt",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "test/unit/electron",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "cgmanifest.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "build/azure-pipelines/win32",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": ".nvmrc",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "model-picker": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "new release": {
+            "issue_count": 4,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 3,
+                    "supporting_files": 4,
+                    "label_issue_count": 4,
+                    "support_percentage": 75.0
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                },
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 4,
+                    "support_percentage": 25.0
+                }
+            ]
+        },
+        "packaging": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "perf": {
+            "issue_count": 3,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 2,
+                    "supporting_files": 4,
+                    "label_issue_count": 3,
+                    "support_percentage": 66.67
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 11,
+                    "label_issue_count": 3,
+                    "support_percentage": 33.33
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 3,
+                    "support_percentage": 33.33
+                }
+            ]
+        },
+        "regression": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "remote-tunnel": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 10,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "server": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/bootstrap-fork.ts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "sessions-list": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "snap": {
+            "issue_count": 2,
+            "path_associations": [
+                {
+                    "path_prefix": "resources/linux/snap",
+                    "supporting_issues": 2,
+                    "supporting_files": 2,
+                    "label_issue_count": 2,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "user-profiles": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "ux": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 3,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "verified": {
+            "issue_count": 39,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 33,
+                    "supporting_files": 129,
+                    "label_issue_count": 39,
+                    "support_percentage": 84.62
+                },
+                {
+                    "path_prefix": "src/vs/sessions",
+                    "supporting_issues": 19,
+                    "supporting_files": 38,
+                    "label_issue_count": 39,
+                    "support_percentage": 48.72
+                },
+                {
+                    "path_prefix": "src/vs/platform",
+                    "supporting_issues": 3,
+                    "supporting_files": 41,
+                    "label_issue_count": 39,
+                    "support_percentage": 7.69
+                },
+                {
+                    "path_prefix": "src/vs/editor",
+                    "supporting_issues": 3,
+                    "supporting_files": 9,
+                    "label_issue_count": 39,
+                    "support_percentage": 7.69
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/markdown-editor-src",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 39,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "extensions/markdown-language-features/scripts",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 39,
+                    "support_percentage": 2.56
+                },
+                {
+                    "path_prefix": "package.json",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 39,
+                    "support_percentage": 2.56
+                }
+            ]
+        },
+        "webview": {
+            "issue_count": 2,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 2,
+                    "supporting_files": 4,
+                    "label_issue_count": 2,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "workbench-views": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 1,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        },
+        "workbench-welcome": {
+            "issue_count": 1,
+            "path_associations": [
+                {
+                    "path_prefix": "src/vs/workbench",
+                    "supporting_issues": 1,
+                    "supporting_files": 2,
+                    "label_issue_count": 1,
+                    "support_percentage": 100.0
+                }
+            ]
+        }
+    }
+}

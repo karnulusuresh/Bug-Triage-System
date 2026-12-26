@@ -1,0 +1,60 @@
+{
+  "phase": "1D",
+  "strategy": "chronological",
+  "train_ratio": 0.85,
+  "evaluation_ratio": 0.15,
+  "source_record_count": 1088,
+  "training": {
+    "record_count": 925,
+    "first_created_at": "2015-11-18T17:22:44Z",
+    "last_created_at": "2026-05-12T16:21:26Z",
+    "output_file": "data\\processed\\historical_bugs.jsonl"
+  },
+  "evaluation": {
+    "record_count": 163,
+    "first_created_at": "2026-05-14T16:17:46Z",
+    "last_created_at": "2026-12-17T22:22:15Z",
+    "output_file": "data\\evaluation\\heldout_bugs.jsonl",
+    "ground_truth_file": "data\\evaluation\\heldout_ground_truth.jsonl"
+  },
+  "cutoff": {
+    "last_training_issue_created_at": "2026-05-12T16:21:26Z",
+    "first_evaluation_issue_created_at": "2026-05-14T16:17:46Z"
+  },
+  "leakage_prevention": {
+    "evaluation_allowed_fields": [
+      "body",
+      "created_at",
+      "html_url",
+      "issue_number",
+      "repository",
+      "title"
+    ],
+    "forbidden_fields": [
+      "changed_files",
+      "labels",
+      "pr_number",
+      "pr_owner",
+      "pr_repository",
+      "verified_at",
+      "verified_pr_count",
+      "verified_prs"
+    ],
+    "evaluation_field_leaks": [],
+    "remaining_pull_request_urls": [],
+    "ground_truth_stored_separately": true
+  },
+  "checks": {
+    "train_and_evaluation_nonempty": true,
+    "no_issue_id_overlap": true,
+    "chronological_order_valid": true,
+    "all_evaluation_fields_allowlisted": true,
+    "no_target_or_pr_field_leakage": true,
+    "no_pull_request_urls_in_evaluation_bodies": true,
+    "all_records_accounted_for": true
+  },
+  "passed_checks": 7,
+  "failed_checks": 0,
+  "validation_status": "PASS",
+  "created_at_utc": "2026-12-20T12:24:40.523505+00:00"
+}

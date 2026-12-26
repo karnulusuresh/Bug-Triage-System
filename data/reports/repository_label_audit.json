@@ -1,0 +1,4508 @@
+[
+    {
+        "name": "*as-designed",
+        "description": "Described behavior is as designed",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*as-designed"
+    },
+    {
+        "name": "*build-fix-driving",
+        "description": "Build-fix driver actively manages this PR.",
+        "color": "a56ba4",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*build-fix-driving"
+    },
+    {
+        "name": "*caused-by-extension",
+        "description": "Issue identified to be caused by an extension",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*caused-by-extension"
+    },
+    {
+        "name": "*dev-question",
+        "description": "VS Code Extension Development Question",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*dev-question"
+    },
+    {
+        "name": "*duplicate",
+        "description": "Issue identified as a duplicate of another issue(s)",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*duplicate"
+    },
+    {
+        "name": "*edu",
+        "description": "Issue is related to grading, coursework, or vscode education specific setup",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*edu"
+    },
+    {
+        "name": "*english-please",
+        "description": "Issue not using English",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*english-please"
+    },
+    {
+        "name": "*error-fix-driving",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*error-fix-driving"
+    },
+    {
+        "name": "*extension-candidate",
+        "description": "Issue identified as good extension implementation",
+        "color": "d4c5f9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*extension-candidate"
+    },
+    {
+        "name": "*fix",
+        "description": "Trigger a agentic workflow to provide analysis and propose PR.",
+        "color": "a56ba4",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*fix"
+    },
+    {
+        "name": "*investigate",
+        "description": "Trigger an agentic workflow to provide analysis",
+        "color": "5864df",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*investigate"
+    },
+    {
+        "name": "*not-reproducible",
+        "description": "Issue cannot be reproduced by VS Code Team member as described",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*not-reproducible"
+    },
+    {
+        "name": "*off-topic",
+        "description": "This issue is not related to this project or is not actionable.",
+        "color": "e3e3e3",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*off-topic"
+    },
+    {
+        "name": "*out-of-scope",
+        "description": "Posted issue is not in scope of VS Code",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*out-of-scope"
+    },
+    {
+        "name": "*question",
+        "description": "Issue represents a question, should be posted to StackOverflow (VS Code)",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*question"
+    },
+    {
+        "name": "*trigger-cache-update",
+        "description": "",
+        "color": "6ee5c9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*trigger-cache-update"
+    },
+    {
+        "name": "*workspace-trust-docs",
+        "description": "Issue to be resolved via workspace trust documentation",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/*workspace-trust-docs"
+    },
+    {
+        "name": "/tests",
+        "description": "",
+        "color": "5a6391",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels//tests"
+    },
+    {
+        "name": "2026-themes",
+        "description": "Issues related to the 2026 light and dark themes",
+        "color": "d1fc46",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/2026-themes"
+    },
+    {
+        "name": "a11y-partner",
+        "description": "Accessibility issue that a parter team is depending on",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/a11y-partner"
+    },
+    {
+        "name": "a11ymas",
+        "description": "Issue from accessibility team",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/a11ymas"
+    },
+    {
+        "name": "accessibility",
+        "description": "Keyboard, mouse, ARIA, vision, screen readers (non-specific) issues",
+        "color": "d93f0b",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/accessibility"
+    },
+    {
+        "name": "accessibility-signal",
+        "description": "Issues pertaining to accessibility signals",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/accessibility-signal"
+    },
+    {
+        "name": "accessibility-sla",
+        "description": "Accessibility issue which have to be fixed or lowered severity based on process",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/accessibility-sla"
+    },
+    {
+        "name": "agent-bakeoff",
+        "description": "Issues related to parallel agent execution flow",
+        "color": "8d2750",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-bakeoff"
+    },
+    {
+        "name": "agent-behavior",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-behavior"
+    },
+    {
+        "name": "agent-debug-panel",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-debug-panel"
+    },
+    {
+        "name": "agent-host",
+        "description": "Issues for the agent-host implementation (not the protocol)",
+        "color": "11c9ce",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-host"
+    },
+    {
+        "name": "agent-host-codex",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-host-codex"
+    },
+    {
+        "name": "agent-host-mitigated",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-host-mitigated"
+    },
+    {
+        "name": "agent-host-protocol",
+        "description": "",
+        "color": "11c9ce",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-host-protocol"
+    },
+    {
+        "name": "agent-merge",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-merge"
+    },
+    {
+        "name": "agent-observability",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-observability"
+    },
+    {
+        "name": "agent-plugins",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-plugins"
+    },
+    {
+        "name": "agent-sandbox",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-sandbox"
+    },
+    {
+        "name": "agent-skills",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agent-skills"
+    },
+    {
+        "name": "agentic-workflows",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agentic-workflows"
+    },
+    {
+        "name": "agents",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents"
+    },
+    {
+        "name": "agents-bar",
+        "description": "Related to our session router, command running the agents bar",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-bar"
+    },
+    {
+        "name": "agents-changes",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-changes"
+    },
+    {
+        "name": "agents-feedback",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-feedback"
+    },
+    {
+        "name": "agents-mobile",
+        "description": "Issues related to Agent Host web/mobile client",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-mobile"
+    },
+    {
+        "name": "agents-new-session",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-new-session"
+    },
+    {
+        "name": "agents-window",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-window"
+    },
+    {
+        "name": "agents-window-git",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-window-git"
+    },
+    {
+        "name": "agents-window-layout",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-window-layout"
+    },
+    {
+        "name": "agents-window-parity",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/agents-window-parity"
+    },
+    {
+        "name": "ai-analyzed",
+        "description": "AI automation workflow has run an analysis of this issue and provided a comment.",
+        "color": "56b35d",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ai-analyzed"
+    },
+    {
+        "name": "ai-customizations",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ai-customizations"
+    },
+    {
+        "name": "ai-generated",
+        "description": "Generated by AI automation workflows",
+        "color": "97e1ba",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ai-generated"
+    },
+    {
+        "name": "ai-translated",
+        "description": "issues translated by the classifier notebook llm",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ai-translated"
+    },
+    {
+        "name": "ai-triaged",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ai-triaged"
+    },
+    {
+        "name": "analytics",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/analytics"
+    },
+    {
+        "name": "android",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/android"
+    },
+    {
+        "name": "api",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/api"
+    },
+    {
+        "name": "api-finalization",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/api-finalization"
+    },
+    {
+        "name": "api-proposal",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/api-proposal"
+    },
+    {
+        "name": "appcenter",
+        "description": "Top crashes extracted from appcenter",
+        "color": "8621A7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/appcenter"
+    },
+    {
+        "name": "approved",
+        "description": "",
+        "color": "9fea16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/approved"
+    },
+    {
+        "name": "authentication",
+        "description": "Issues with the Authentication platform",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/authentication"
+    },
+    {
+        "name": "authentication-github",
+        "description": "Issues with the GitHub Authentication extension",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/authentication-github"
+    },
+    {
+        "name": "authentication-microsoft",
+        "description": "Issues with the Microsoft Authentication extension",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/authentication-microsoft"
+    },
+    {
+        "name": "author-verification-requested",
+        "description": "Issues potentially verifiable by issue author",
+        "color": "d4c5f9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/author-verification-requested"
+    },
+    {
+        "name": "auto-model",
+        "description": "Automatic model selection",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/auto-model"
+    },
+    {
+        "name": "automated",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/automated"
+    },
+    {
+        "name": "automations",
+        "description": "Issue for the sessions window automation feature",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/automations"
+    },
+    {
+        "name": "bisect-ext",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/bisect-ext"
+    },
+    {
+        "name": "blocked",
+        "description": "TPI is blocked",
+        "color": "D93F0B",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/blocked"
+    },
+    {
+        "name": "bot-proposal",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/bot-proposal"
+    },
+    {
+        "name": "bracket-pair-colorization",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/bracket-pair-colorization"
+    },
+    {
+        "name": "bracket-pair-guides",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/bracket-pair-guides"
+    },
+    {
+        "name": "breadcrumbs",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/breadcrumbs"
+    },
+    {
+        "name": "browser-integration",
+        "description": "Web browsing features integrated into VS Code (e.g., integrated browser)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/browser-integration"
+    },
+    {
+        "name": "bug",
+        "description": "Issue identified by VS Code Team member as probable bug",
+        "color": "8D6673",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/bug"
+    },
+    {
+        "name": "build-fix",
+        "description": "PR created by build-fix automation.",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/build-fix"
+    },
+    {
+        "name": "build-fix-learnings-recorded",
+        "description": "Closed build-fix PR learnings have been recorded.",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/build-fix-learnings-recorded"
+    },
+    {
+        "name": "build-fix-need-intervention",
+        "description": "Build-fix automation requires human intervention.",
+        "color": "d73a4a",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/build-fix-need-intervention"
+    },
+    {
+        "name": "c",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/c"
+    },
+    {
+        "name": "c#",
+        "description": "C# support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/c%23"
+    },
+    {
+        "name": "c++",
+        "description": "C++ support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/c++"
+    },
+    {
+        "name": "callhierarchy",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/callhierarchy"
+    },
+    {
+        "name": "candidate",
+        "description": "Issue identified as probable candidate for fixing in the next release",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/candidate"
+    },
+    {
+        "name": "canvases",
+        "description": "Issues related to Copilot canvases",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/canvases"
+    },
+    {
+        "name": "capi",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/capi"
+    },
+    {
+        "name": "changes-requested",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/changes-requested"
+    },
+    {
+        "name": "chat",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat"
+    },
+    {
+        "name": "chat-agent",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-agent"
+    },
+    {
+        "name": "chat-agent-editing",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-agent-editing"
+    },
+    {
+        "name": "chat-agents-view",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-agents-view"
+    },
+    {
+        "name": "chat-ask",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-ask"
+    },
+    {
+        "name": "chat-authentication",
+        "description": "Issues specifically about authenticating in Chat",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-authentication"
+    },
+    {
+        "name": "chat-background",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-background"
+    },
+    {
+        "name": "chat-billing",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-billing"
+    },
+    {
+        "name": "chat-claude-agent",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-claude-agent"
+    },
+    {
+        "name": "chat-cli-integration",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-cli-integration"
+    },
+    {
+        "name": "chat-cloud-agent",
+        "description": "Cloud agent related features/bugs",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-cloud-agent"
+    },
+    {
+        "name": "chat-codebase",
+        "description": "Chat codebase knowledge. Includes #codebase and @workspace",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-codebase"
+    },
+    {
+        "name": "chat-custom-modes",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-custom-modes"
+    },
+    {
+        "name": "chat-customizations",
+        "description": "Instruction, agent, skill, and prompt files related issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-customizations"
+    },
+    {
+        "name": "chat-edit-tools",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-edit-tools"
+    },
+    {
+        "name": "chat-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-editor"
+    },
+    {
+        "name": "chat-ext-issue",
+        "description": "Triaging assistance tag. Automatically applied if an issue comes from the chat oss repo.",
+        "color": "4e273c",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-ext-issue"
+    },
+    {
+        "name": "chat-external-agent",
+        "description": "The platform for external agent integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-external-agent"
+    },
+    {
+        "name": "chat-files-summary",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-files-summary"
+    },
+    {
+        "name": "chat-fix",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-fix"
+    },
+    {
+        "name": "chat-hooks",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-hooks"
+    },
+    {
+        "name": "chat-infinite-response-loop",
+        "description": "",
+        "color": "0052CC",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-infinite-response-loop"
+    },
+    {
+        "name": "chat-input",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-input"
+    },
+    {
+        "name": "chat-language-context",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-language-context"
+    },
+    {
+        "name": "chat-lm-management",
+        "description": "Language models management",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-lm-management"
+    },
+    {
+        "name": "chat-lm-unavailable",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-lm-unavailable"
+    },
+    {
+        "name": "chat-mcp",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-mcp"
+    },
+    {
+        "name": "chat-mcp-management",
+        "description": "Issues related to browsing and managing MCP Servers in VS Code",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-mcp-management"
+    },
+    {
+        "name": "chat-mermaid",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-mermaid"
+    },
+    {
+        "name": "chat-new-workspace",
+        "description": "For issues and pull requests related to creating new workspaces with #new",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-new-workspace"
+    },
+    {
+        "name": "chat-notebook",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-notebook"
+    },
+    {
+        "name": "chat-notifications",
+        "description": "Issues related to notifications shown in chat",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-notifications"
+    },
+    {
+        "name": "chat-participants",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-participants"
+    },
+    {
+        "name": "chat-perf-regression",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-perf-regression"
+    },
+    {
+        "name": "chat-plan-agent",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-plan-agent"
+    },
+    {
+        "name": "chat-pr-title",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-pr-title"
+    },
+    {
+        "name": "chat-public-code-blocking",
+        "description": "Responses blocked due to public code matches",
+        "color": "1d76db",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-public-code-blocking"
+    },
+    {
+        "name": "chat-rai-content-filters",
+        "description": "Requests blocked by RAI content filters",
+        "color": "5319E7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-rai-content-filters"
+    },
+    {
+        "name": "chat-rate-limiting",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-rate-limiting"
+    },
+    {
+        "name": "chat-request-failed",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-request-failed"
+    },
+    {
+        "name": "chat-response",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-response"
+    },
+    {
+        "name": "chat-review",
+        "description": "Copilot code reviews in VS Code",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-review"
+    },
+    {
+        "name": "chat-semantic-search",
+        "description": "Issues related to semantic search or anything powered by semantic search",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-semantic-search"
+    },
+    {
+        "name": "chat-setup",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-setup"
+    },
+    {
+        "name": "chat-showcase",
+        "description": "Issue should be featured in our chat tips",
+        "color": "e40595",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-showcase"
+    },
+    {
+        "name": "chat-subagents",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-subagents"
+    },
+    {
+        "name": "chat-summarization",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-summarization"
+    },
+    {
+        "name": "chat-terminal",
+        "description": "The run in terminal tool in chat",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-terminal"
+    },
+    {
+        "name": "chat-terminal-output-monitor",
+        "description": "Output monitoring in the terminal tool which detects when commands finish or user input is required",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-terminal-output-monitor"
+    },
+    {
+        "name": "chat-tips",
+        "description": "Tips in the chat UI",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-tips"
+    },
+    {
+        "name": "chat-todos",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-todos"
+    },
+    {
+        "name": "chat-tools",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-tools"
+    },
+    {
+        "name": "chat-toolsets",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-toolsets"
+    },
+    {
+        "name": "chat-undo",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-undo"
+    },
+    {
+        "name": "chat-vision",
+        "description": "Image support in Chat",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chat-vision"
+    },
+    {
+        "name": "cherry-pick-artifact",
+        "description": "Auto-generated cherry-pick PR",
+        "color": "bfd4f2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/cherry-pick-artifact"
+    },
+    {
+        "name": "chrome-devtools",
+        "description": "Issues related to developer tools",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chrome-devtools"
+    },
+    {
+        "name": "chromium",
+        "description": "Issues and items related to Chromium",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chromium"
+    },
+    {
+        "name": "chronicle",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/chronicle"
+    },
+    {
+        "name": "claude",
+        "description": "Issues related to the claude model",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/claude"
+    },
+    {
+        "name": "claude-agent",
+        "description": "Integration with the Claude Agent SDK",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/claude-agent"
+    },
+    {
+        "name": "cloud-changes",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/cloud-changes"
+    },
+    {
+        "name": "cloud-sandbox",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/cloud-sandbox"
+    },
+    {
+        "name": "code-cli",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/code-cli"
+    },
+    {
+        "name": "code-lens",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/code-lens"
+    },
+    {
+        "name": "code-server-web",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/code-server-web"
+    },
+    {
+        "name": "codex-agent",
+        "description": "Integration with Codex extension",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/codex-agent"
+    },
+    {
+        "name": "codex-sdk-auto-upgrade",
+        "description": "Automated bundled Codex SDK version-bump PR",
+        "color": "1D76DB",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/codex-sdk-auto-upgrade"
+    },
+    {
+        "name": "command-center",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/command-center"
+    },
+    {
+        "name": "comments",
+        "description": "Comments Provider/Widget/Panel issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/comments"
+    },
+    {
+        "name": "config",
+        "description": "VS Code configuration, settings",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/config"
+    },
+    {
+        "name": "confirm-with-newer-runtime",
+        "description": "Issues that need newer runtime builds to confirm",
+        "color": "7FDDCA",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/confirm-with-newer-runtime"
+    },
+    {
+        "name": "confirmation-pending",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/confirmation-pending"
+    },
+    {
+        "name": "confirmed",
+        "description": "Issue has been confirmed by VS Code Team member",
+        "color": "009800",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/confirmed"
+    },
+    {
+        "name": "containers",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/containers"
+    },
+    {
+        "name": "content-exclusions",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/content-exclusions"
+    },
+    {
+        "name": "context-keys",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/context-keys"
+    },
+    {
+        "name": "context-widget",
+        "description": "Issues affecting the chat context widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/context-widget"
+    },
+    {
+        "name": "continue-working-on",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/continue-working-on"
+    },
+    {
+        "name": "copilot",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot"
+    },
+    {
+        "name": "copilot-cli-agent",
+        "description": "Background Agent related features/bugs",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-cli-agent"
+    },
+    {
+        "name": "copilot-connectors",
+        "description": "",
+        "color": "49505a",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-connectors"
+    },
+    {
+        "name": "copilot-no-auth",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-no-auth"
+    },
+    {
+        "name": "copilot-sdk-auto-upgrade",
+        "description": "Automated Copilot SDK version-bump PR",
+        "color": "1D76DB",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-sdk-auto-upgrade"
+    },
+    {
+        "name": "copilot-sdk-historical-replay",
+        "description": "Temporary historical replay of Copilot SDK bump automation",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-sdk-historical-replay"
+    },
+    {
+        "name": "copilot-sdk-main-evaluation",
+        "description": "Do not merge: unpublished Copilot SDK main evaluation",
+        "color": "8957e5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/copilot-sdk-main-evaluation"
+    },
+    {
+        "name": "cross-file-editing",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/cross-file-editing"
+    },
+    {
+        "name": "css-less-scss",
+        "description": "Issues and items concerning CSS,Less,SCSS styling",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/css-less-scss"
+    },
+    {
+        "name": "custom-editors",
+        "description": "Custom editor API (webview based editors)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/custom-editors"
+    },
+    {
+        "name": "customizations-marketplace",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/customizations-marketplace"
+    },
+    {
+        "name": "deb",
+        "description": "Issues related to the deb package",
+        "color": "006B75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/deb"
+    },
+    {
+        "name": "debt",
+        "description": "Code quality issues",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/debt"
+    },
+    {
+        "name": "debug",
+        "description": "Debug viewlet, configurations, breakpoints, adapter issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/debug"
+    },
+    {
+        "name": "debug-console",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/debug-console"
+    },
+    {
+        "name": "debug-disassembly",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/debug-disassembly"
+    },
+    {
+        "name": "debug-triggered-breakpoint",
+        "description": "",
+        "color": "BFDADC",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/debug-triggered-breakpoint"
+    },
+    {
+        "name": "deferred",
+        "description": "Issues that were automatically moved out of the release milestone",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/deferred"
+    },
+    {
+        "name": "dependencies",
+        "description": "Pull requests that update a dependency file",
+        "color": "0366d6",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/dependencies"
+    },
+    {
+        "name": "devcontainers_package_manager",
+        "description": "Pull requests that update devcontainers_package_manager code",
+        "color": "2753E3",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/devcontainers_package_manager"
+    },
+    {
+        "name": "dialogs",
+        "description": "Issues with native and custom dialogs",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/dialogs"
+    },
+    {
+        "name": "dictation",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/dictation"
+    },
+    {
+        "name": "diff-editor",
+        "description": "Diff editor issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/diff-editor"
+    },
+    {
+        "name": "docs-experience",
+        "description": "",
+        "color": "1f8893",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/docs-experience"
+    },
+    {
+        "name": "dropdown",
+        "description": "DropDown (SelectBox widget) native and custom issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/dropdown"
+    },
+    {
+        "name": "duplicate",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/duplicate"
+    },
+    {
+        "name": "edge",
+        "description": "Issues running VSCode in Web on Edge",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/edge"
+    },
+    {
+        "name": "editor-api",
+        "description": "Issues about the API of vscode in the area of editors",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-api"
+    },
+    {
+        "name": "editor-autoclosing",
+        "description": "Editor automatic closing of parens / brackets / etc.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-autoclosing"
+    },
+    {
+        "name": "editor-autoindent",
+        "description": "Editor auto indentation issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-autoindent"
+    },
+    {
+        "name": "editor-bracket-matching",
+        "description": "Editor brace matching",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-bracket-matching"
+    },
+    {
+        "name": "editor-clipboard",
+        "description": "Editor clipboard issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-clipboard"
+    },
+    {
+        "name": "editor-code-actions",
+        "description": "Editor inplace actions (Ctrl + .)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-code-actions"
+    },
+    {
+        "name": "editor-color-picker",
+        "description": "Editor color picker widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-color-picker"
+    },
+    {
+        "name": "editor-columnselect",
+        "description": "Editor column selection issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-columnselect"
+    },
+    {
+        "name": "editor-commands",
+        "description": "Editor text manipulation commands",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-commands"
+    },
+    {
+        "name": "editor-comments",
+        "description": "Editor commenting/uncommenting commands",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-comments"
+    },
+    {
+        "name": "editor-contrib",
+        "description": "Editor collection of extras",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-contrib"
+    },
+    {
+        "name": "editor-core",
+        "description": "Editor basic functionality",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-core"
+    },
+    {
+        "name": "editor-drag-and-drop",
+        "description": "Editor UI drag-and-drop operations",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-drag-and-drop"
+    },
+    {
+        "name": "editor-edit-context",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-edit-context"
+    },
+    {
+        "name": "editor-error-widget",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-error-widget"
+    },
+    {
+        "name": "editor-find",
+        "description": "Editor find operations",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-find"
+    },
+    {
+        "name": "editor-folding",
+        "description": "Editor code folding issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-folding"
+    },
+    {
+        "name": "editor-gpu",
+        "description": "Editor GPU rendering related issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-gpu"
+    },
+    {
+        "name": "editor-highlight",
+        "description": "Editor selection/word highlight issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-highlight"
+    },
+    {
+        "name": "editor-hover",
+        "description": "Editor mouse hover",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-hover"
+    },
+    {
+        "name": "editor-indent-detection",
+        "description": "Issues around the guessing of indentation for files",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-indent-detection"
+    },
+    {
+        "name": "editor-indent-guides",
+        "description": "Editor indentation guides",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-indent-guides"
+    },
+    {
+        "name": "editor-input",
+        "description": "Editor text input",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-input"
+    },
+    {
+        "name": "editor-input-IME",
+        "description": "Editor input of characters not on keyboard",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-input-IME"
+    },
+    {
+        "name": "editor-insets",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-insets"
+    },
+    {
+        "name": "editor-lines",
+        "description": "Issues related to editor lines",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-lines"
+    },
+    {
+        "name": "editor-minimap",
+        "description": "Code/Text minimap widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-minimap"
+    },
+    {
+        "name": "editor-multicursor",
+        "description": "Editor multiple cursor issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-multicursor"
+    },
+    {
+        "name": "editor-output",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-output"
+    },
+    {
+        "name": "editor-parameter-hints",
+        "description": "Function, method and class parameter hint widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-parameter-hints"
+    },
+    {
+        "name": "editor-refactor-preview",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-refactor-preview"
+    },
+    {
+        "name": "editor-render-whitespace",
+        "description": "Editor whitespace rendering issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-render-whitespace"
+    },
+    {
+        "name": "editor-rendering",
+        "description": "Editor rendering issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-rendering"
+    },
+    {
+        "name": "editor-RTL",
+        "description": "Editor Right-To-Left or Bi-Di issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-RTL"
+    },
+    {
+        "name": "editor-scrollbar",
+        "description": "Editor scrolling issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-scrollbar"
+    },
+    {
+        "name": "editor-sorting",
+        "description": "Issues related to editor sorting functionality.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-sorting"
+    },
+    {
+        "name": "editor-sticky-scroll",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-sticky-scroll"
+    },
+    {
+        "name": "editor-sticky-scroll-decorations",
+        "description": "Bugs in relation to adding decorations to sticky scroll",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-sticky-scroll-decorations"
+    },
+    {
+        "name": "editor-symbols",
+        "description": "definitions, declarations, references",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-symbols"
+    },
+    {
+        "name": "editor-synced-region",
+        "description": "Issues related to synced region functionality in editor",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-synced-region"
+    },
+    {
+        "name": "editor-textbuffer",
+        "description": "Editor text buffer",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-textbuffer"
+    },
+    {
+        "name": "editor-theming",
+        "description": "Issues related to the way themes are applied to editors",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-theming"
+    },
+    {
+        "name": "editor-widgets",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-widgets"
+    },
+    {
+        "name": "editor-window",
+        "description": "Issues around editor window UI",
+        "color": "2d96a0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-window"
+    },
+    {
+        "name": "editor-wordnav",
+        "description": "Editor word navigation issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-wordnav"
+    },
+    {
+        "name": "editor-wrapping",
+        "description": "Editor line wrapping issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/editor-wrapping"
+    },
+    {
+        "name": "electron",
+        "description": "Issues and items related to Electron",
+        "color": "fef2c0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron"
+    },
+    {
+        "name": "electron-12-update",
+        "description": "Issues and items related to electron 12 update",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-12-update"
+    },
+    {
+        "name": "electron-13-update",
+        "description": "Issues related to electron 13 update",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-13-update"
+    },
+    {
+        "name": "electron-16-update",
+        "description": "Issues related to electron 16 update",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-16-update"
+    },
+    {
+        "name": "electron-17-update",
+        "description": "Issues related to electron 17 update",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-17-update"
+    },
+    {
+        "name": "electron-18-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-18-update"
+    },
+    {
+        "name": "electron-19-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-19-update"
+    },
+    {
+        "name": "electron-22-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-22-update"
+    },
+    {
+        "name": "electron-24-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-24-update"
+    },
+    {
+        "name": "electron-25-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-25-update"
+    },
+    {
+        "name": "electron-27-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-27-update"
+    },
+    {
+        "name": "electron-28-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-28-update"
+    },
+    {
+        "name": "electron-29-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-29-update"
+    },
+    {
+        "name": "electron-32-update",
+        "description": "",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-32-update"
+    },
+    {
+        "name": "electron-34-update",
+        "description": "",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-34-update"
+    },
+    {
+        "name": "electron-35-update",
+        "description": "",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-35-update"
+    },
+    {
+        "name": "electron-39-update",
+        "description": "",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-39-update"
+    },
+    {
+        "name": "electron-42-update",
+        "description": "",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-42-update"
+    },
+    {
+        "name": "electron-blocker",
+        "description": "Issues in next update of Electron preventing update",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/electron-blocker"
+    },
+    {
+        "name": "emmet",
+        "description": "Emmet related issues",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/emmet"
+    },
+    {
+        "name": "emmet-parse",
+        "description": "Issue caused by the current Emmet parser",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/emmet-parse"
+    },
+    {
+        "name": "endgame-plan",
+        "description": "VS Code - Next release plan for endgame",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/endgame-plan"
+    },
+    {
+        "name": "engineering",
+        "description": "VS Code - Build / issue tracking / etc.",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/engineering"
+    },
+    {
+        "name": "error-list",
+        "description": "Problems view",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/error-list"
+    },
+    {
+        "name": "error-telemetry",
+        "description": "VS Code - Issues generated by telemetry",
+        "color": "8D6673",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/error-telemetry"
+    },
+    {
+        "name": "errors-fix",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/errors-fix"
+    },
+    {
+        "name": "errors-fix-need-intervention",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/errors-fix-need-intervention"
+    },
+    {
+        "name": "ESM",
+        "description": "Issues caused by our AMD => ESM work",
+        "color": "FBCA04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ESM"
+    },
+    {
+        "name": "exploration",
+        "description": "",
+        "color": "888BFC",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/exploration"
+    },
+    {
+        "name": "extension",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension"
+    },
+    {
+        "name": "extension-activation",
+        "description": "Issues related to extension activation",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension-activation"
+    },
+    {
+        "name": "extension-host",
+        "description": "Extension host issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension-host"
+    },
+    {
+        "name": "extension-prerelease",
+        "description": "Issues related extension prerelease support",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension-prerelease"
+    },
+    {
+        "name": "extension-recommendations",
+        "description": "Extension recommendations issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension-recommendations"
+    },
+    {
+        "name": "extension-signature",
+        "description": "Issues related to extension signature verification",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extension-signature"
+    },
+    {
+        "name": "extensions",
+        "description": "Issues concerning extensions",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extensions"
+    },
+    {
+        "name": "extensions-development",
+        "description": "Issues for developing extensions",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extensions-development"
+    },
+    {
+        "name": "extensions-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extensions-editor"
+    },
+    {
+        "name": "extensions-view",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/extensions-view"
+    },
+    {
+        "name": "feature-request",
+        "description": "Request for new features or functionality",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/feature-request"
+    },
+    {
+        "name": "fetch-tool",
+        "description": "Issues concerning the fetch internal tool and web extracting service",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fetch-tool"
+    },
+    {
+        "name": "file-decorations",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-decorations"
+    },
+    {
+        "name": "file-encoding",
+        "description": "File encoding type issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-encoding"
+    },
+    {
+        "name": "file-explorer",
+        "description": "Explorer widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-explorer"
+    },
+    {
+        "name": "file-glob",
+        "description": "File glob engine",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-glob"
+    },
+    {
+        "name": "file-io",
+        "description": "File I/O",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-io"
+    },
+    {
+        "name": "file-nesting",
+        "description": "Issues relating to file nesting",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-nesting"
+    },
+    {
+        "name": "file-watcher",
+        "description": "File watcher",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/file-watcher"
+    },
+    {
+        "name": "firefox",
+        "description": "Issues running VSCode in Web on Firefox",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/firefox"
+    },
+    {
+        "name": "fixed-in-electron-13",
+        "description": "Issues fixed with Electron 13.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-13"
+    },
+    {
+        "name": "fixed-in-electron-14",
+        "description": "Issues fixed with Electron 14.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-14"
+    },
+    {
+        "name": "fixed-in-electron-16",
+        "description": "Issues fixed with Electron 16.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-16"
+    },
+    {
+        "name": "fixed-in-electron-17",
+        "description": "Issues fixed with electron 17 update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-17"
+    },
+    {
+        "name": "fixed-in-electron-18",
+        "description": "Issues fixed with Electron 18.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-18"
+    },
+    {
+        "name": "fixed-in-electron-19",
+        "description": "Issues fixed with Electron 19.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-19"
+    },
+    {
+        "name": "fixed-in-electron-20",
+        "description": "Issues fixed with Electron 20.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-20"
+    },
+    {
+        "name": "fixed-in-electron-21",
+        "description": "Issues fixed with Electron 21.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-21"
+    },
+    {
+        "name": "fixed-in-electron-22",
+        "description": "Issues fixed with Electron 22.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-22"
+    },
+    {
+        "name": "fixed-in-electron-25",
+        "description": "Issues fixed with Electron 25.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-25"
+    },
+    {
+        "name": "fixed-in-electron-27",
+        "description": "Issues fixed with Electron 27.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-27"
+    },
+    {
+        "name": "fixed-in-electron-28",
+        "description": "Issues fixed with Electron 28.x update",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/fixed-in-electron-28"
+    },
+    {
+        "name": "flaky-test",
+        "description": "",
+        "color": "b60205",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/flaky-test"
+    },
+    {
+        "name": "flaky-test-fix",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/flaky-test-fix"
+    },
+    {
+        "name": "font-rendering",
+        "description": "Font rendering issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/font-rendering"
+    },
+    {
+        "name": "font-token-customization",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/font-token-customization"
+    },
+    {
+        "name": "formatting",
+        "description": "Source formatter issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/formatting"
+    },
+    {
+        "name": "freeze-slow-crash-leak",
+        "description": "VS Code crashing, performance, freeze and memory leak issues",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/freeze-slow-crash-leak"
+    },
+    {
+        "name": "gemini",
+        "description": "Issues related to the experience with Google Gemini models",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/gemini"
+    },
+    {
+        "name": "getting-started",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/getting-started"
+    },
+    {
+        "name": "ghcs-adoption-needed",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghcs-adoption-needed"
+    },
+    {
+        "name": "ghcs-in-progress",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghcs-in-progress"
+    },
+    {
+        "name": "ghcs-pushed",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghcs-pushed"
+    },
+    {
+        "name": "ghcs-scenario-blocking",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghcs-scenario-blocking"
+    },
+    {
+        "name": "ghcs-scenario-found",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghcs-scenario-found"
+    },
+    {
+        "name": "ghost-text",
+        "description": "Issues related to ghost text (used for inline-completions and suggestion preview)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ghost-text"
+    },
+    {
+        "name": "git",
+        "description": "GIT issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/git"
+    },
+    {
+        "name": "git-provenance",
+        "description": "Issues related to source code origin/provenance.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/git-provenance"
+    },
+    {
+        "name": "github",
+        "description": "Github extension",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/github"
+    },
+    {
+        "name": "github-codespaces",
+        "description": "",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/github-codespaces"
+    },
+    {
+        "name": "github-mcp-server",
+        "description": "Issues related to the GitHub MCP Server integration in the Copilot Chat extension",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/github-mcp-server"
+    },
+    {
+        "name": "github-repositories",
+        "description": "Issues related to GitHub Repositories",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/github-repositories"
+    },
+    {
+        "name": "github_actions",
+        "description": "Pull requests that update GitHub Actions code",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/github_actions"
+    },
+    {
+        "name": "go",
+        "description": "Go support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/go"
+    },
+    {
+        "name": "good first issue",
+        "description": "Issues identified as good for first-time contributors",
+        "color": "fef2c0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/good%20first%20issue"
+    },
+    {
+        "name": "gpo",
+        "description": "Group policies",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/gpo"
+    },
+    {
+        "name": "gpt",
+        "description": "gpt family of models",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/gpt"
+    },
+    {
+        "name": "gpu",
+        "description": "Issues concerning GPU related items",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/gpu"
+    },
+    {
+        "name": "grammar",
+        "description": "Syntax highlighting grammar",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/grammar"
+    },
+    {
+        "name": "grid-widget",
+        "description": "Grid view widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/grid-widget"
+    },
+    {
+        "name": "hackathon",
+        "description": "Label reserved for specific events",
+        "color": "DDC099",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/hackathon"
+    },
+    {
+        "name": "help translation",
+        "description": "Issues related to translation - translation help wanted",
+        "color": "fef2c0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/help%20translation"
+    },
+    {
+        "name": "help wanted",
+        "description": "Issues identified as good community contribution opportunities",
+        "color": "fef2c0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/help%20wanted"
+    },
+    {
+        "name": "hotspot",
+        "description": "An area of the codebase that needs improvement",
+        "color": "e95022",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/hotspot"
+    },
+    {
+        "name": "html",
+        "description": "HTML support issues",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/html"
+    },
+    {
+        "name": "human-evals",
+        "description": "Issues found and flagged from evals sessions run with humans",
+        "color": "cba69d",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/human-evals"
+    },
+    {
+        "name": "icon-brand",
+        "description": "VS Code brand icon issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/icon-brand"
+    },
+    {
+        "name": "icons-product",
+        "description": "Issues for in-product icons",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/icons-product"
+    },
+    {
+        "name": "icons-widget",
+        "description": "Issues related to icons widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/icons-widget"
+    },
+    {
+        "name": "image-carousel",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/image-carousel"
+    },
+    {
+        "name": "image-preview",
+        "description": "Built-in image preview extension",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/image-preview"
+    },
+    {
+        "name": "important",
+        "description": "Issue identified as high-priority",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/important"
+    },
+    {
+        "name": "inbox-one",
+        "description": "",
+        "color": "8c231f",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inbox-one"
+    },
+    {
+        "name": "info-needed",
+        "description": "Issue requires more information from poster",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/info-needed"
+    },
+    {
+        "name": "inlay-hints",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inlay-hints"
+    },
+    {
+        "name": "inline-chat",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inline-chat"
+    },
+    {
+        "name": "inline-chat-affordance",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inline-chat-affordance"
+    },
+    {
+        "name": "inline-completions",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inline-completions"
+    },
+    {
+        "name": "inline-completions-service",
+        "description": "Copilot completions issues needing input from science, copilot-client, or contextualization",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inline-completions-service"
+    },
+    {
+        "name": "inline-suggestions-quality",
+        "description": "",
+        "color": "e3e3e3",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/inline-suggestions-quality"
+    },
+    {
+        "name": "insiders-released",
+        "description": "Patch has been released in VS Code Insiders",
+        "color": "64BEAA",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/insiders-released"
+    },
+    {
+        "name": "install-update",
+        "description": "VS Code installation and upgrade system issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/install-update"
+    },
+    {
+        "name": "integration-test-failure",
+        "description": "",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/integration-test-failure"
+    },
+    {
+        "name": "intellisense-config",
+        "description": "Intellisense configuration issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/intellisense-config"
+    },
+    {
+        "name": "interactive-playground",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/interactive-playground"
+    },
+    {
+        "name": "interactive-window",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/interactive-window"
+    },
+    {
+        "name": "intervention-behind-base",
+        "description": "Build-fix PR branch is behind its base and requires a human update.",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/intervention-behind-base"
+    },
+    {
+        "name": "intervention-invalid-rerun",
+        "description": "Build-fix rerun request failed trusted validation.",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/intervention-invalid-rerun"
+    },
+    {
+        "name": "intervention-patch-too-large",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/intervention-patch-too-large"
+    },
+    {
+        "name": "invalid",
+        "description": "Issue identified as not relevant or not valid",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/invalid"
+    },
+    {
+        "name": "invalid-testplan-item",
+        "description": "",
+        "color": "f2e946",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/invalid-testplan-item"
+    },
+    {
+        "name": "ios-ipados",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ios-ipados"
+    },
+    {
+        "name": "issue-bot",
+        "description": "Issues concerning the issue bot!",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/issue-bot"
+    },
+    {
+        "name": "issue-reporter",
+        "description": "Issue reporter widget issues",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/issue-reporter"
+    },
+    {
+        "name": "iteration-plan",
+        "description": "VS Code - Upcoming iteration plan",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/iteration-plan"
+    },
+    {
+        "name": "iteration-plan-draft",
+        "description": "VS Code - Upcoming iteration plan (Draft)",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/iteration-plan-draft"
+    },
+    {
+        "name": "javascript",
+        "description": "JavaScript support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/javascript"
+    },
+    {
+        "name": "json",
+        "description": "JSON support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/json"
+    },
+    {
+        "name": "json-sorting",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/json-sorting"
+    },
+    {
+        "name": "keep",
+        "description": "Issues we should not close as out of scope",
+        "color": "009800",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/keep"
+    },
+    {
+        "name": "keybindings",
+        "description": "VS Code keybinding issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/keybindings"
+    },
+    {
+        "name": "keybindings-editor",
+        "description": "Keybinding editor issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/keybindings-editor"
+    },
+    {
+        "name": "keyboard-layout",
+        "description": "Keyboard layout issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/keyboard-layout"
+    },
+    {
+        "name": "keychain",
+        "description": "Issues related to OS keychain access",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/keychain"
+    },
+    {
+        "name": "L10N",
+        "description": "Translation issue",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/L10N"
+    },
+    {
+        "name": "l10n-platform",
+        "description": "Localization platform issues (not wrong translations)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/l10n-platform"
+    },
+    {
+        "name": "label-provider",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/label-provider"
+    },
+    {
+        "name": "languages-basic",
+        "description": "Basic language support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/languages-basic"
+    },
+    {
+        "name": "languages-diagnostics",
+        "description": "Source problems reporting",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/languages-diagnostics"
+    },
+    {
+        "name": "languages-guessing",
+        "description": "Language guessing issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/languages-guessing"
+    },
+    {
+        "name": "latex",
+        "description": "Latex support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/latex"
+    },
+    {
+        "name": "layout",
+        "description": "General VS Code workbench layout issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/layout"
+    },
+    {
+        "name": "lcd-text-rendering",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/lcd-text-rendering"
+    },
+    {
+        "name": "license",
+        "description": "VS Code and component license issues",
+        "color": "0e8a16",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/license"
+    },
+    {
+        "name": "linux",
+        "description": "Issues with VS Code on Linux",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/linux"
+    },
+    {
+        "name": "list-widget",
+        "description": "List widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/list-widget"
+    },
+    {
+        "name": "live-demo-blocker",
+        "description": "This issue is blocking a live demo at a conference talk",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/live-demo-blocker"
+    },
+    {
+        "name": "live-preview",
+        "description": "Issues for the Live Preview extension. Please file these under the vscode-livepreview repo instead.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/live-preview"
+    },
+    {
+        "name": "lm-access",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/lm-access"
+    },
+    {
+        "name": "local-harness",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/local-harness"
+    },
+    {
+        "name": "log",
+        "description": "VS Code log issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/log"
+    },
+    {
+        "name": "lua",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/lua"
+    },
+    {
+        "name": "macos",
+        "description": "Issues with VS Code on MAC/OS X",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos"
+    },
+    {
+        "name": "macos-big-sur",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos-big-sur"
+    },
+    {
+        "name": "macos-catalina",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos-catalina"
+    },
+    {
+        "name": "macos-monterey",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos-monterey"
+    },
+    {
+        "name": "macos-sequoia",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos-sequoia"
+    },
+    {
+        "name": "macos-ventura",
+        "description": "",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/macos-ventura"
+    },
+    {
+        "name": "markdown",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/markdown"
+    },
+    {
+        "name": "markdown-core",
+        "description": "Markdown rendering in core VS Code",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/markdown-core"
+    },
+    {
+        "name": "markdown-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/markdown-editor"
+    },
+    {
+        "name": "markdown-ext",
+        "description": "The Markdown extension: language features and preview",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/markdown-ext"
+    },
+    {
+        "name": "marketplace",
+        "description": "Microsoft VS Code Marketplace issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/marketplace"
+    },
+    {
+        "name": "math",
+        "description": "Feature and issues to help mathematical/research workflows",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/math"
+    },
+    {
+        "name": "mcp",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mcp"
+    },
+    {
+        "name": "menus",
+        "description": "Menu items and widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/menus"
+    },
+    {
+        "name": "merge-conflict",
+        "description": "Merge conflict decorations and actions",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/merge-conflict"
+    },
+    {
+        "name": "merge-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/merge-editor"
+    },
+    {
+        "name": "merge-editor-workbench",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/merge-editor-workbench"
+    },
+    {
+        "name": "mermaid",
+        "description": "Issues with Mermaid diagram rendering",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mermaid"
+    },
+    {
+        "name": "mitigated",
+        "description": "Issue has workaround in place",
+        "color": "009800",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mitigated"
+    },
+    {
+        "name": "mock-feature",
+        "description": "",
+        "color": "27af80",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mock-feature"
+    },
+    {
+        "name": "model-byok",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/model-byok"
+    },
+    {
+        "name": "model-picker",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/model-picker"
+    },
+    {
+        "name": "model-upgrade",
+        "description": "Issues relating to new models for Copilot",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/model-upgrade"
+    },
+    {
+        "name": "modernization",
+        "description": "",
+        "color": "ffd51a",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/modernization"
+    },
+    {
+        "name": "mojave",
+        "description": "VS Code on OS X Mojave issues",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mojave"
+    },
+    {
+        "name": "monaco-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/monaco-editor"
+    },
+    {
+        "name": "msal-logs-requested",
+        "description": "MSAL Runtime logs from the user have been requested",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/msal-logs-requested"
+    },
+    {
+        "name": "msal-upstream-opened",
+        "description": "MSAL Runtime internal issue opened",
+        "color": "5AB734",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/msal-upstream-opened"
+    },
+    {
+        "name": "mulit-chat-sessions",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mulit-chat-sessions"
+    },
+    {
+        "name": "multi-chat-sessions",
+        "description": "Mulit-chat sessions issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/multi-chat-sessions"
+    },
+    {
+        "name": "multi-diff-editor",
+        "description": "Multi diff editor issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/multi-diff-editor"
+    },
+    {
+        "name": "multi-monitor",
+        "description": "Issues with multiple display setups",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/multi-monitor"
+    },
+    {
+        "name": "mxc",
+        "description": "sandbox upstream package.",
+        "color": "a24610",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/mxc"
+    },
+    {
+        "name": "native-file-dialog",
+        "description": "Issues with native file dialog",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/native-file-dialog"
+    },
+    {
+        "name": "needs-signoff",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/needs-signoff"
+    },
+    {
+        "name": "NES",
+        "description": "Issues related to the next edit suggestions feature",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/NES"
+    },
+    {
+        "name": "NES-extension",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/NES-extension"
+    },
+    {
+        "name": "NES-ux",
+        "description": "UI / UX issues related to the next edit suggestions feature",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/NES-ux"
+    },
+    {
+        "name": "network",
+        "description": "Network related issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/network"
+    },
+    {
+        "name": "new release",
+        "description": "Issues found in a recent release of VS Code",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/new%20release"
+    },
+    {
+        "name": "nls",
+        "description": "Issues related to NLS processing (not translation issues)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/nls"
+    },
+    {
+        "name": "nodejs",
+        "description": "NodeJS support issues",
+        "color": "fef2c0",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/nodejs"
+    },
+    {
+        "name": "notebook",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook"
+    },
+    {
+        "name": "notebook-accessibility",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-accessibility"
+    },
+    {
+        "name": "notebook-api",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-api"
+    },
+    {
+        "name": "notebook-cell-editor",
+        "description": "Bugs related to code editors in Notebooks (not intellisense / LS's)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-cell-editor"
+    },
+    {
+        "name": "notebook-celltoolbar",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-celltoolbar"
+    },
+    {
+        "name": "notebook-clipboard",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-clipboard"
+    },
+    {
+        "name": "notebook-code-actions",
+        "description": "Notebook editor code actions",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-code-actions"
+    },
+    {
+        "name": "notebook-commands",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-commands"
+    },
+    {
+        "name": "notebook-debugging",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-debugging"
+    },
+    {
+        "name": "notebook-diff",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-diff"
+    },
+    {
+        "name": "notebook-dnd",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-dnd"
+    },
+    {
+        "name": "notebook-execution",
+        "description": "Issues related to running cells in a notebook",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-execution"
+    },
+    {
+        "name": "notebook-find",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-find"
+    },
+    {
+        "name": "notebook-folding",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-folding"
+    },
+    {
+        "name": "notebook-format",
+        "description": "Formatting support for notebooks",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-format"
+    },
+    {
+        "name": "notebook-globaltoolbar",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-globaltoolbar"
+    },
+    {
+        "name": "notebook-ipynb",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-ipynb"
+    },
+    {
+        "name": "notebook-kernel-picker",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-kernel-picker"
+    },
+    {
+        "name": "notebook-language",
+        "description": "Bugs related to general interaction with languages",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-language"
+    },
+    {
+        "name": "notebook-layout",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-layout"
+    },
+    {
+        "name": "notebook-liveshare",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-liveshare"
+    },
+    {
+        "name": "notebook-markdown",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-markdown"
+    },
+    {
+        "name": "notebook-output",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-output"
+    },
+    {
+        "name": "notebook-perf",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-perf"
+    },
+    {
+        "name": "notebook-remote",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-remote"
+    },
+    {
+        "name": "notebook-serialization",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-serialization"
+    },
+    {
+        "name": "notebook-statusbar",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-statusbar"
+    },
+    {
+        "name": "notebook-sticky-scroll",
+        "description": "Sticky Scroll in Notebook Editor",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-sticky-scroll"
+    },
+    {
+        "name": "notebook-toc-outline",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-toc-outline"
+    },
+    {
+        "name": "notebook-undo-redo",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-undo-redo"
+    },
+    {
+        "name": "notebook-variables",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-variables"
+    },
+    {
+        "name": "notebook-workbench-integration",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-workbench-integration"
+    },
+    {
+        "name": "notebook-workflow",
+        "description": "Issues that interrupt expected or desirable behavior",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/notebook-workflow"
+    },
+    {
+        "name": "npm",
+        "description": "Issues with the built-in npm extension",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/npm"
+    },
+    {
+        "name": "on-hold",
+        "description": "",
+        "color": "AF5E5E",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/on-hold"
+    },
+    {
+        "name": "on-release-notes",
+        "description": "Issue/pull request mentioned in release notes",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/on-release-notes"
+    },
+    {
+        "name": "on-testplan",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/on-testplan"
+    },
+    {
+        "name": "open-editors",
+        "description": "Issues related to the OPEN EDITORS view",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/open-editors"
+    },
+    {
+        "name": "opener",
+        "description": "Opener service issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/opener"
+    },
+    {
+        "name": "oss-tool",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/oss-tool"
+    },
+    {
+        "name": "otel",
+        "description": "OTel (OpenTelemetry)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/otel"
+    },
+    {
+        "name": "outline",
+        "description": "Source outline view issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/outline"
+    },
+    {
+        "name": "output",
+        "description": "Output channel system issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/output"
+    },
+    {
+        "name": "packaging",
+        "description": "Issues with the package config or distribution",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/packaging"
+    },
+    {
+        "name": "panel-chat",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/panel-chat"
+    },
+    {
+        "name": "papercut :drop_of_blood:",
+        "description": "A particularly annoying issue impacting someone on the team",
+        "color": "8D6673",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/papercut%20:drop_of_blood:"
+    },
+    {
+        "name": "perf",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/perf"
+    },
+    {
+        "name": "perf-bloat",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/perf-bloat"
+    },
+    {
+        "name": "perf-profile",
+        "description": "",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/perf-profile"
+    },
+    {
+        "name": "perf-startup",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/perf-startup"
+    },
+    {
+        "name": "performance",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/performance"
+    },
+    {
+        "name": "php",
+        "description": "PHP support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/php"
+    },
+    {
+        "name": "plan-item",
+        "description": "VS Code - planned item for upcoming",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/plan-item"
+    },
+    {
+        "name": "plg",
+        "description": "",
+        "color": "d7a333",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/plg"
+    },
+    {
+        "name": "polish",
+        "description": "Cleanup and polish issue",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/polish"
+    },
+    {
+        "name": "portable-mode",
+        "description": "VS Code portable mode issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/portable-mode"
+    },
+    {
+        "name": "postponed-during-endgame",
+        "description": "Endgame champ removed the planed milestone",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/postponed-during-endgame"
+    },
+    {
+        "name": "pr-demo",
+        "description": "A PR demo was recorded for this pull request",
+        "color": "5319e7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/pr-demo"
+    },
+    {
+        "name": "pr-test-failure-triage",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/pr-test-failure-triage"
+    },
+    {
+        "name": "product-feedback",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/product-feedback"
+    },
+    {
+        "name": "proxy",
+        "description": "Issues regarding network proxies",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/proxy"
+    },
+    {
+        "name": "pull-requests",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/pull-requests"
+    },
+    {
+        "name": "python",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/python"
+    },
+    {
+        "name": "question-discussion",
+        "description": "Question that could be a discussion topic (experimental label)",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/question-discussion"
+    },
+    {
+        "name": "quick-chat",
+        "description": "Quick-chat issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/quick-chat"
+    },
+    {
+        "name": "quick-open",
+        "description": "Quick-open issues (search, commands)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/quick-open"
+    },
+    {
+        "name": "quick-pick",
+        "description": "Quick-pick widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/quick-pick"
+    },
+    {
+        "name": "recent-regression",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/recent-regression"
+    },
+    {
+        "name": "references-viewlet",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/references-viewlet"
+    },
+    {
+        "name": "regression",
+        "description": "Something that used to work is now broken",
+        "color": "8D6673",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/regression"
+    },
+    {
+        "name": "release-cherry-pick",
+        "description": "Automated cherry-pick between release and main branches",
+        "color": "1d76db",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/release-cherry-pick"
+    },
+    {
+        "name": "release-notes",
+        "description": "Release notes issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/release-notes"
+    },
+    {
+        "name": "remote",
+        "description": "Remote system operations issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote"
+    },
+    {
+        "name": "remote-connection",
+        "description": "Issues about the remote connection",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote-connection"
+    },
+    {
+        "name": "remote-desktop",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote-desktop"
+    },
+    {
+        "name": "remote-explorer",
+        "description": "Remote explorer view",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote-explorer"
+    },
+    {
+        "name": "remote-session-tools",
+        "description": "Issues related to Agents Window tools for managing sessions on remote Agent Hosts",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote-session-tools"
+    },
+    {
+        "name": "remote-tunnel",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/remote-tunnel"
+    },
+    {
+        "name": "rename",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/rename"
+    },
+    {
+        "name": "repro-steps-needed",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/repro-steps-needed"
+    },
+    {
+        "name": "rpm",
+        "description": "Issues related to the rpm package",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/rpm"
+    },
+    {
+        "name": "ruby",
+        "description": "Ruby support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ruby"
+    },
+    {
+        "name": "runCommands",
+        "description": "Issues related to command 'runCommands'",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/runCommands"
+    },
+    {
+        "name": "rust",
+        "description": "Pull requests that update Rust code",
+        "color": "000000",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/rust"
+    },
+    {
+        "name": "safari",
+        "description": "Issues running VSCode in Web on Safari",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/safari"
+    },
+    {
+        "name": "sandbox",
+        "description": "Running VSCode in a node-free environment",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/sandbox"
+    },
+    {
+        "name": "sash-widget",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/sash-widget"
+    },
+    {
+        "name": "scm",
+        "description": "General SCM compound issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/scm"
+    },
+    {
+        "name": "screencast-mode",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/screencast-mode"
+    },
+    {
+        "name": "search",
+        "description": "Search widget and operation issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/search"
+    },
+    {
+        "name": "search-api",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/search-api"
+    },
+    {
+        "name": "search-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/search-editor"
+    },
+    {
+        "name": "search-replace",
+        "description": "Search and replace issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/search-replace"
+    },
+    {
+        "name": "secret-storage",
+        "description": "Issues with the Secret Storage feature",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/secret-storage"
+    },
+    {
+        "name": "security",
+        "description": "",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/security"
+    },
+    {
+        "name": "self-host-qa",
+        "description": "",
+        "color": "5319e7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/self-host-qa"
+    },
+    {
+        "name": "semantic-tokens",
+        "description": "Semantic tokens issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/semantic-tokens"
+    },
+    {
+        "name": "server",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/server"
+    },
+    {
+        "name": "service-outage",
+        "description": "",
+        "color": "f7c6c7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/service-outage"
+    },
+    {
+        "name": "sessions-list",
+        "description": "Issues related to sessions list in agents window",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/sessions-list"
+    },
+    {
+        "name": "settings-editor",
+        "description": "VS Code settings editor issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/settings-editor"
+    },
+    {
+        "name": "settings-search",
+        "description": "Settings editor remote search provider issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/settings-search"
+    },
+    {
+        "name": "settings-sync",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/settings-sync"
+    },
+    {
+        "name": "settings-sync-server",
+        "description": "Settings Sync Server Issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/settings-sync-server"
+    },
+    {
+        "name": "shared-process",
+        "description": "VS Code shared process issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/shared-process"
+    },
+    {
+        "name": "shell-env",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/shell-env"
+    },
+    {
+        "name": "simple-browser",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/simple-browser"
+    },
+    {
+        "name": "simple-file-dialog",
+        "description": "Issues with simple file dialog",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/simple-file-dialog"
+    },
+    {
+        "name": "smart-select",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/smart-select"
+    },
+    {
+        "name": "smoke-test",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/smoke-test"
+    },
+    {
+        "name": "smoke-test-failure",
+        "description": "",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/smoke-test-failure"
+    },
+    {
+        "name": "smoketest-ai-triage",
+        "description": "A smoke test failed and is being triaged by Copilot",
+        "color": "65b1ba",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/smoketest-ai-triage"
+    },
+    {
+        "name": "snap",
+        "description": "Issues related to the snap package",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/snap"
+    },
+    {
+        "name": "snippets",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/snippets"
+    },
+    {
+        "name": "spam",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/spam"
+    },
+    {
+        "name": "splitview-widget",
+        "description": "Splitview UI system issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/splitview-widget"
+    },
+    {
+        "name": "ssh",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ssh"
+    },
+    {
+        "name": "stable-anomaly",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/stable-anomaly"
+    },
+    {
+        "name": "stale",
+        "description": "Issues that have not been triaged in an appropriate amount of time",
+        "color": "D4C5F9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/stale"
+    },
+    {
+        "name": "suggest",
+        "description": "IntelliSense, Auto Complete",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/suggest"
+    },
+    {
+        "name": "system-context-menu",
+        "description": "Issue related to context menu drawn by the OS",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/system-context-menu"
+    },
+    {
+        "name": "table-widget",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/table-widget"
+    },
+    {
+        "name": "tasks",
+        "description": "Task system issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tasks"
+    },
+    {
+        "name": "team-low-hanging",
+        "description": "Low effort issues team members can help fix. No external contributions will be accepted.",
+        "color": "7f33b2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/team-low-hanging"
+    },
+    {
+        "name": "telemetry",
+        "description": "Telemetry system issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/telemetry"
+    },
+    {
+        "name": "terminal",
+        "description": "General terminal issues that don't fall under another label",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal"
+    },
+    {
+        "name": "terminal-accessibility",
+        "description": "Issues related to the terminal help widget, accessibility buffer, or navigation mode",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-accessibility"
+    },
+    {
+        "name": "terminal-agent-tools",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-agent-tools"
+    },
+    {
+        "name": "terminal-auto-approve",
+        "description": "Related to the terminal's auto approve logic",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-auto-approve"
+    },
+    {
+        "name": "terminal-chat-tools",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-chat-tools"
+    },
+    {
+        "name": "terminal-conpty",
+        "description": "Integrated terminal issues related to the ConPTY backend",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-conpty"
+    },
+    {
+        "name": "terminal-editors",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-editors"
+    },
+    {
+        "name": "terminal-env-collection",
+        "description": "Issues related to the EnvironmentVariableCollection API",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-env-collection"
+    },
+    {
+        "name": "terminal-external",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-external"
+    },
+    {
+        "name": "terminal-find",
+        "description": "Relating the terminal's find widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-find"
+    },
+    {
+        "name": "terminal-images",
+        "description": "Issues related to images in the terminal",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-images"
+    },
+    {
+        "name": "terminal-inline-chat",
+        "description": "Issues related to the terminal inline chat widget",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-inline-chat"
+    },
+    {
+        "name": "terminal-input",
+        "description": "Relating to typing in the terminal not doing the right thing, IMEs not working, etc.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-input"
+    },
+    {
+        "name": "terminal-layout",
+        "description": "Issue relating to resizing, scroll bar position, terminal dimensions, etc.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-layout"
+    },
+    {
+        "name": "terminal-ligatures",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-ligatures"
+    },
+    {
+        "name": "terminal-links",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-links"
+    },
+    {
+        "name": "terminal-local-echo",
+        "description": "Relating to the terminal's local echo and line editing for remote windows",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-local-echo"
+    },
+    {
+        "name": "terminal-parser",
+        "description": "Related to xterm.js parsing incoming data from the pty",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-parser"
+    },
+    {
+        "name": "terminal-persistence",
+        "description": "Relating to process reconnection or process revive",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-persistence"
+    },
+    {
+        "name": "terminal-process",
+        "description": "Problems launching processes, managing ptys, exiting, process leaks, etc.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-process"
+    },
+    {
+        "name": "terminal-profiles",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-profiles"
+    },
+    {
+        "name": "terminal-quick-fix",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-quick-fix"
+    },
+    {
+        "name": "terminal-rendering",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-rendering"
+    },
+    {
+        "name": "terminal-shell-bash",
+        "description": "An issue in the terminal specific to bash, including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-bash"
+    },
+    {
+        "name": "terminal-shell-cmd",
+        "description": "An issue in the terminal specific to command prompt on Windows",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-cmd"
+    },
+    {
+        "name": "terminal-shell-fish",
+        "description": "An issue in the terminal specific to fish, including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-fish"
+    },
+    {
+        "name": "terminal-shell-git-bash",
+        "description": "An issue in the terminal specific to git bash on Windows, including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-git-bash"
+    },
+    {
+        "name": "terminal-shell-integration",
+        "description": "Shell integration infrastructure, command decorations, etc.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-integration"
+    },
+    {
+        "name": "terminal-shell-pwsh",
+        "description": "An issue in the terminal specific to PowerShell, including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-pwsh"
+    },
+    {
+        "name": "terminal-shell-sh",
+        "description": "An issue in the terminal specific to sh (bourne shell), including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-sh"
+    },
+    {
+        "name": "terminal-shell-zsh",
+        "description": "An issue in the terminal specific to zsh, including shell integration",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-shell-zsh"
+    },
+    {
+        "name": "terminal-sticky-scroll",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-sticky-scroll"
+    },
+    {
+        "name": "terminal-suggest",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-suggest"
+    },
+    {
+        "name": "terminal-tabs",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-tabs"
+    },
+    {
+        "name": "terminal-tools",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/terminal-tools"
+    },
+    {
+        "name": "test-coverage",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/test-coverage"
+    },
+    {
+        "name": "test-disabled",
+        "description": "",
+        "color": "ededed",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/test-disabled"
+    },
+    {
+        "name": "testing",
+        "description": "Built-in testing support",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/testing"
+    },
+    {
+        "name": "testplan-item",
+        "description": "",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/testplan-item"
+    },
+    {
+        "name": "testplan-item-for-agent",
+        "description": "",
+        "color": "c257c5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/testplan-item-for-agent"
+    },
+    {
+        "name": "themes",
+        "description": "Color theme issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/themes"
+    },
+    {
+        "name": "timeline",
+        "description": "Timeline view issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/timeline"
+    },
+    {
+        "name": "timeline-git",
+        "description": "Timeline view issues with Git history",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/timeline-git"
+    },
+    {
+        "name": "timeline-local-history",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/timeline-local-history"
+    },
+    {
+        "name": "titlebar",
+        "description": "VS Code main title bar issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/titlebar"
+    },
+    {
+        "name": "tokenization",
+        "description": "Text tokenization",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tokenization"
+    },
+    {
+        "name": "touch/pointer",
+        "description": "Touch and Pointer Device support related issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/touch/pointer"
+    },
+    {
+        "name": "trackpad/scroll",
+        "description": "Trackpad device issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/trackpad/scroll"
+    },
+    {
+        "name": "translation-required-arabic",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-arabic"
+    },
+    {
+        "name": "translation-required-bosnian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-bosnian"
+    },
+    {
+        "name": "translation-required-catalan",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-catalan"
+    },
+    {
+        "name": "translation-required-chinese-simplified",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-chinese-simplified"
+    },
+    {
+        "name": "translation-required-chinese-traditional",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-chinese-traditional"
+    },
+    {
+        "name": "translation-required-croatian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-croatian"
+    },
+    {
+        "name": "translation-required-czech",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-czech"
+    },
+    {
+        "name": "translation-required-dutch",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-dutch"
+    },
+    {
+        "name": "translation-required-filipino",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-filipino"
+    },
+    {
+        "name": "translation-required-finnish",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-finnish"
+    },
+    {
+        "name": "translation-required-french",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-french"
+    },
+    {
+        "name": "translation-required-german",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-german"
+    },
+    {
+        "name": "translation-required-hebrew",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-hebrew"
+    },
+    {
+        "name": "translation-required-hungarian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-hungarian"
+    },
+    {
+        "name": "translation-required-indonesian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-indonesian"
+    },
+    {
+        "name": "translation-required-italian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-italian"
+    },
+    {
+        "name": "translation-required-japanese",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-japanese"
+    },
+    {
+        "name": "translation-required-korean",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-korean"
+    },
+    {
+        "name": "translation-required-persian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-persian"
+    },
+    {
+        "name": "translation-required-polish",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-polish"
+    },
+    {
+        "name": "translation-required-portuguese-brazil",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-portuguese-brazil"
+    },
+    {
+        "name": "translation-required-romanian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-romanian"
+    },
+    {
+        "name": "translation-required-russian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-russian"
+    },
+    {
+        "name": "translation-required-spanish",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-spanish"
+    },
+    {
+        "name": "translation-required-swedish",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-swedish"
+    },
+    {
+        "name": "translation-required-thai",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-thai"
+    },
+    {
+        "name": "translation-required-tongan",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-tongan"
+    },
+    {
+        "name": "translation-required-turkish",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-turkish"
+    },
+    {
+        "name": "translation-required-ukrainian",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-ukrainian"
+    },
+    {
+        "name": "translation-required-undefined",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-undefined"
+    },
+    {
+        "name": "translation-required-vietnamese",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-vietnamese"
+    },
+    {
+        "name": "translation-required-welsh",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-welsh"
+    },
+    {
+        "name": "translation-required-yucatec-maya",
+        "description": "",
+        "color": "c29cff",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/translation-required-yucatec-maya"
+    },
+    {
+        "name": "tree-sitter",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tree-sitter"
+    },
+    {
+        "name": "tree-sitter-autoindent-candidate",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tree-sitter-autoindent-candidate"
+    },
+    {
+        "name": "tree-sticky-scroll",
+        "description": "Sticky Scroll in Trees",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tree-sticky-scroll"
+    },
+    {
+        "name": "tree-views",
+        "description": "Extension tree view issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tree-views"
+    },
+    {
+        "name": "tree-widget",
+        "description": "Tree widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/tree-widget"
+    },
+    {
+        "name": "triage-miss",
+        "description": "Agentic triage result was incorrect in some way",
+        "color": "6d749e",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/triage-miss"
+    },
+    {
+        "name": "triage-needed",
+        "description": "",
+        "color": "D4C5F9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/triage-needed"
+    },
+    {
+        "name": "typehierarchy",
+        "description": "",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/typehierarchy"
+    },
+    {
+        "name": "typescript",
+        "description": "Typescript support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/typescript"
+    },
+    {
+        "name": "UBB",
+        "description": "Issues related to UBB",
+        "color": "29a8a6",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/UBB"
+    },
+    {
+        "name": "unc",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/unc"
+    },
+    {
+        "name": "under-discussion",
+        "description": "Issue is under discussion for relevance, priority, approach",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/under-discussion"
+    },
+    {
+        "name": "undo-redo",
+        "description": "Issues around undo/redo",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/undo-redo"
+    },
+    {
+        "name": "unicode-highlight",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/unicode-highlight"
+    },
+    {
+        "name": "unified-managed-settings",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/unified-managed-settings"
+    },
+    {
+        "name": "unit-test-failure",
+        "description": "",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/unit-test-failure"
+    },
+    {
+        "name": "unreleased",
+        "description": "Patch has not yet been released in VS Code Insiders",
+        "color": "D1B697",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/unreleased"
+    },
+    {
+        "name": "upstream",
+        "description": "Issue identified as 'upstream' component related (exists outside of VS Code)",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/upstream"
+    },
+    {
+        "name": "upstream-issue-fixed",
+        "description": "The underlying upstream issue has been fixed",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/upstream-issue-fixed"
+    },
+    {
+        "name": "upstream-issue-linked",
+        "description": "This is an upstream issue that has been reported upstream",
+        "color": "dcdcdc",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/upstream-issue-linked"
+    },
+    {
+        "name": "upstream-issue-pending",
+        "description": "Issues that are caused by chromium but have not been reported due to pending minimal repro",
+        "color": "A3C48D",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/upstream-issue-pending"
+    },
+    {
+        "name": "uri",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/uri"
+    },
+    {
+        "name": "user-profiles",
+        "description": "User profile management",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/user-profiles"
+    },
+    {
+        "name": "ux",
+        "description": "User experience issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ux"
+    },
+    {
+        "name": "ux-feedback-wanted",
+        "description": "",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/ux-feedback-wanted"
+    },
+    {
+        "name": "variable-resolving",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/variable-resolving"
+    },
+    {
+        "name": "verification-found",
+        "description": "Issue verification failed",
+        "color": "f7c6c7",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/verification-found"
+    },
+    {
+        "name": "verification-needed",
+        "description": "Verification of issue is requested",
+        "color": "d4c5f9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/verification-needed"
+    },
+    {
+        "name": "verification-steps-needed",
+        "description": "Steps to verify are needed for verification",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/verification-steps-needed"
+    },
+    {
+        "name": "verified",
+        "description": "Verification succeeded",
+        "color": "009800",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/verified"
+    },
+    {
+        "name": "VIM",
+        "description": "VIM issue",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/VIM"
+    },
+    {
+        "name": "virtual-documents",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/virtual-documents"
+    },
+    {
+        "name": "virtual-machine",
+        "description": "Issues related to virtualbox, parallels etc",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/virtual-machine"
+    },
+    {
+        "name": "virtual-workspaces",
+        "description": "Issues related to Virtual Workspace",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/virtual-workspaces"
+    },
+    {
+        "name": "visualbasic",
+        "description": "Visual Basic support issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/visualbasic"
+    },
+    {
+        "name": "voice-mode",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/voice-mode"
+    },
+    {
+        "name": "vsc-eval-candidate",
+        "description": "",
+        "color": "0ab1d1",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/vsc-eval-candidate"
+    },
+    {
+        "name": "vscode-automation-mcp",
+        "description": "Issues related to the mcp server used for development (in test/mcp)",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/vscode-automation-mcp"
+    },
+    {
+        "name": "vscode-build",
+        "description": "VS Code build process issues",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/vscode-build"
+    },
+    {
+        "name": "vscode-website",
+        "description": "Microsoft VS Code website issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/vscode-website"
+    },
+    {
+        "name": "vscode.dev",
+        "description": "Issues related to vscode.dev",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/vscode.dev"
+    },
+    {
+        "name": "waiting-for-review",
+        "description": "",
+        "color": "d4c5f9",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/waiting-for-review"
+    },
+    {
+        "name": "wayland",
+        "description": "Issue related to wayland display server",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/wayland"
+    },
+    {
+        "name": "web",
+        "description": "Issues related to running VSCode in the web",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/web"
+    },
+    {
+        "name": "webview",
+        "description": "Webview issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/webview"
+    },
+    {
+        "name": "webview-views",
+        "description": "Webview views in the sidebar and panel",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/webview-views"
+    },
+    {
+        "name": "windows",
+        "description": "VS Code on Windows issues",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/windows"
+    },
+    {
+        "name": "windows 11",
+        "description": "VS Code on Windows 11 issues",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/windows%2011"
+    },
+    {
+        "name": "windows 7",
+        "description": "VS Code on Windows 7 issues",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/windows%207"
+    },
+    {
+        "name": "winget",
+        "description": "Issues related to winget packages",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/winget"
+    },
+    {
+        "name": "wont-fix",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/wont-fix"
+    },
+    {
+        "name": "workbench-actions",
+        "description": "Workbench Actions Support",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-actions"
+    },
+    {
+        "name": "workbench-auxsidebar",
+        "description": "Issues for secondary sidebar",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-auxsidebar"
+    },
+    {
+        "name": "workbench-auxwindow",
+        "description": "Issues related to use of auxiliary (\"floating\") windows.",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-auxwindow"
+    },
+    {
+        "name": "workbench-banner",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-banner"
+    },
+    {
+        "name": "workbench-cli",
+        "description": "VS Code Command line issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-cli"
+    },
+    {
+        "name": "workbench-copilot",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-copilot"
+    },
+    {
+        "name": "workbench-custom-labels",
+        "description": "Issues related to Workbench Editor Custom Labels",
+        "color": "C5DEF5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-custom-labels"
+    },
+    {
+        "name": "workbench-diagnostics",
+        "description": "General VS Code built-in diagnostic issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-diagnostics"
+    },
+    {
+        "name": "workbench-dim-unfocused",
+        "description": "Related to the accessibility.dimUnfocused.* feature",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-dim-unfocused"
+    },
+    {
+        "name": "workbench-dnd",
+        "description": "Drag-and-drop issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-dnd"
+    },
+    {
+        "name": "workbench-editor-grid",
+        "description": "Grid layout issues in the editor area",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-editor-grid"
+    },
+    {
+        "name": "workbench-editor-groups",
+        "description": "Issues related to editor groups",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-editor-groups"
+    },
+    {
+        "name": "workbench-editor-resolver",
+        "description": "Issues resolving the editor inputs",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-editor-resolver"
+    },
+    {
+        "name": "workbench-editors",
+        "description": "Managing of editor widgets in workbench window",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-editors"
+    },
+    {
+        "name": "workbench-electron",
+        "description": "Electron-VS Code issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-electron"
+    },
+    {
+        "name": "workbench-fonts",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-fonts"
+    },
+    {
+        "name": "workbench-history",
+        "description": "History item issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-history"
+    },
+    {
+        "name": "workbench-hot-exit",
+        "description": "Preservation of unsaved changes across restarts",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-hot-exit"
+    },
+    {
+        "name": "workbench-hover",
+        "description": "Hover issues in the workbench",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-hover"
+    },
+    {
+        "name": "workbench-launch",
+        "description": "Workbench launch",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-launch"
+    },
+    {
+        "name": "workbench-link",
+        "description": "Link protection in workbench",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-link"
+    },
+    {
+        "name": "workbench-modal-editor",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-modal-editor"
+    },
+    {
+        "name": "workbench-multiroot",
+        "description": "Multi-root (multiple folders) issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-multiroot"
+    },
+    {
+        "name": "workbench-notifications",
+        "description": "Notification widget issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-notifications"
+    },
+    {
+        "name": "workbench-os-integration",
+        "description": "Native OS integration issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-os-integration"
+    },
+    {
+        "name": "workbench-rapid-render",
+        "description": "Splash during startup",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-rapid-render"
+    },
+    {
+        "name": "workbench-run-as-admin",
+        "description": "Issues concerning running as administrator",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-run-as-admin"
+    },
+    {
+        "name": "workbench-state",
+        "description": "UI state across restarts",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-state"
+    },
+    {
+        "name": "workbench-status",
+        "description": "Status bar",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-status"
+    },
+    {
+        "name": "workbench-tabs",
+        "description": "VS Code editor tab issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-tabs"
+    },
+    {
+        "name": "workbench-touchbar",
+        "description": "Mac touchbar issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-touchbar"
+    },
+    {
+        "name": "workbench-untitled-editors",
+        "description": "Managing of untitled editors in workbench window",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-untitled-editors"
+    },
+    {
+        "name": "workbench-views",
+        "description": "Workbench view issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-views"
+    },
+    {
+        "name": "workbench-welcome",
+        "description": "Welcome page issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-welcome"
+    },
+    {
+        "name": "workbench-window",
+        "description": "Window management",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-window"
+    },
+    {
+        "name": "workbench-workspace",
+        "description": "Workspace issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-workspace"
+    },
+    {
+        "name": "workbench-zen",
+        "description": "Full screen 'Zen' view issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workbench-zen"
+    },
+    {
+        "name": "workspace-edit",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workspace-edit"
+    },
+    {
+        "name": "workspace-symbols",
+        "description": "",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workspace-symbols"
+    },
+    {
+        "name": "workspace-trust",
+        "description": "Trusted workspaces",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/workspace-trust"
+    },
+    {
+        "name": "WSL",
+        "description": "Issue when using WSL",
+        "color": "006b75",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/WSL"
+    },
+    {
+        "name": "xai",
+        "description": "",
+        "color": "20b9c2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/xai"
+    },
+    {
+        "name": "zoom",
+        "description": "VS Code window zoom issues",
+        "color": "c5def5",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/zoom"
+    },
+    {
+        "name": "~accessibility-sla",
+        "description": "Tag to trigger automated comments on accessibility issues.",
+        "color": "e11d21",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~accessibility-sla"
+    },
+    {
+        "name": "~agent-behavior",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~agent-behavior"
+    },
+    {
+        "name": "~capi",
+        "description": "label to automatically assign capi issue owners",
+        "color": "aaaaaa",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~capi"
+    },
+    {
+        "name": "~chat-authentication",
+        "description": "Duplicate of the meta issue tracking issues with user sign-in or authentication",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-authentication"
+    },
+    {
+        "name": "~chat-billing",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-billing"
+    },
+    {
+        "name": "~chat-infinite-response-loop",
+        "description": "Duplicate of the meta issue tracking scenario where responses loop infinitely",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-infinite-response-loop"
+    },
+    {
+        "name": "~chat-lm-unavailable",
+        "description": "Duplicate of the meta issue tracking when the language model is unavailable",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-lm-unavailable"
+    },
+    {
+        "name": "~chat-no-response-returned",
+        "description": "Duplicate of the meta issue tracking chat requests with no response returned",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-no-response-returned"
+    },
+    {
+        "name": "~chat-public-code-blocking",
+        "description": "Duplicate of the meta issue tracking chat requests blocked as public code matches",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-public-code-blocking"
+    },
+    {
+        "name": "~chat-rai-content-filters",
+        "description": "Duplicate of the meta issue tracking scenario where chat requests are blocked by the RAI.",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-rai-content-filters"
+    },
+    {
+        "name": "~chat-rate-limiting",
+        "description": "Duplicate of the meta issue tracking chat requests blocked due to rate limiting",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-rate-limiting"
+    },
+    {
+        "name": "~chat-request-failed",
+        "description": "Duplicate of the meta issue tracking failed chat request scenarios",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~chat-request-failed"
+    },
+    {
+        "name": "~confirmation-needed",
+        "description": "",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~confirmation-needed"
+    },
+    {
+        "name": "~copilot-video-please",
+        "description": "⚠️WIP🏗️ Use in PRs. Runs Copilot CLI agent to record a video of \"trying out the change\"",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~copilot-video-please"
+    },
+    {
+        "name": "~info-needed",
+        "description": "Issue requires more information from poster (with bot comment)",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~info-needed"
+    },
+    {
+        "name": "~release-cherry-pick",
+        "description": "Trigger: cherry-pick this PR to the latest release branch",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~release-cherry-pick"
+    },
+    {
+        "name": "~requires-eval-assessment",
+        "description": "Evals will be run and will generate a report upon completion",
+        "color": "e72e40",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~requires-eval-assessment"
+    },
+    {
+        "name": "~requires-ui-validation",
+        "description": "Kick off a validation in an agentic workflow and post video result.",
+        "color": "b88970",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~requires-ui-validation"
+    },
+    {
+        "name": "~spam",
+        "description": "Closes an issue as spam or code of conduct (with bot comment)",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~spam"
+    },
+    {
+        "name": "~verification-steps-needed",
+        "description": "Steps to verify are needed (with bot comment)",
+        "color": "fbca04",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~verification-steps-needed"
+    },
+    {
+        "name": "~version-info-needed",
+        "description": "Issue requires version information from poster",
+        "color": "E2A1C2",
+        "url": "https://api.github.com/repos/microsoft/vscode/labels/~version-info-needed"
+    }
+]

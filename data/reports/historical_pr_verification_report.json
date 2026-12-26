@@ -1,0 +1,18 @@
+{
+  "phase": "1C.2",
+  "repository": "microsoft/vscode",
+  "candidate_count": 4000,
+  "accepted_issue_count": 1088,
+  "rejected_issue_count": 2912,
+  "verified_pr_count": 1131,
+  "changed_file_count": 3700,
+  "api_error_event_count": 404,
+  "processed_issue_count": 4000,
+  "unprocessed_issue_count": 0,
+  "unprocessed_issue_numbers": [],
+  "acceptance_rate": 27.2,
+  "rejection_reasons": {
+    "no_verified_closing_pr": 2912
+  },
+  "completed_at_utc": "2026-12-20T12:11:07.173060+00:00"
+}

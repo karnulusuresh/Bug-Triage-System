@@ -1,0 +1,19 @@
+{
+    "phase": "Phase 1B.3 - Linked PR Verification",
+    "repository": "microsoft/vscode",
+    "sample_size": 100,
+    "accepted_count": 78,
+    "rejected_count": 22,
+    "acceptance_rate": 0.78,
+    "rejection_rate": 0.22,
+    "rejection_reasons": {
+        "no_verified_closing_pr": 22
+    },
+    "total_verified_prs": 78,
+    "total_changed_files": 433,
+    "completed_at": "2026-12-19T05:19:05.537199+00:00",
+    "outputs": {
+        "accepted": "data\\processed\\phase1b_verified_issues.jsonl",
+        "rejected": "data\\reports\\phase1b_rejected_issues.jsonl"
+    }
+}

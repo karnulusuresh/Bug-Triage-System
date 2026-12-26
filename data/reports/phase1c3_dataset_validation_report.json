@@ -1,0 +1,69 @@
+{
+  "phase": "1C.3",
+  "validated_at_utc": "2026-12-20T12:17:14.241035+00:00",
+  "dataset_counts": {
+    "candidate_issues": 4000,
+    "accepted_issues": 1088,
+    "rejected_issues": 2912,
+    "verified_prs": 1131,
+    "changed_files": 3700
+  },
+  "integrity": {
+    "unique_candidate_ids": 4000,
+    "unique_accepted_ids": 1088,
+    "unique_rejected_ids": 2912,
+    "overlapping_issue_ids": 0,
+    "unaccounted_candidate_ids": 0,
+    "unexpected_classified_ids": 0,
+    "malformed_jsonl_lines": 0,
+    "duplicate_pr_records": 0
+  },
+  "repository_distribution": {
+    "microsoft/vscode": 1100,
+    "microsoft/vscode-livepreview": 2,
+    "DefinitelyTyped/DefinitelyTyped": 1,
+    "VSCodeVim/Vim": 1,
+    "microsoft/typescript-styled-plugin": 1,
+    "microsoft/vscode-js-debug": 5,
+    "microsoft/vscode-css-languageservice": 1,
+    "microsoft/vscode-markdown-languageservice": 1,
+    "microsoft/vscode-docs": 1,
+    "microsoft/vscode-copilot-chat": 17,
+    "microsoft/vscode-pull-request-github": 1
+  },
+  "historical_error_audit": {
+    "error_events": 404,
+    "unique_issues_with_errors": 373,
+    "eventually_classified_issues": 373,
+    "unresolved_issues": []
+  },
+  "invalid_records": {
+    "accepted_records": [],
+    "pr_records": [],
+    "duplicate_pr_records": []
+  },
+  "checks": {
+    "candidate_count_is_4000": true,
+    "candidate_ids_unique": true,
+    "accepted_ids_unique": true,
+    "rejected_ids_unique": true,
+    "accepted_rejected_do_not_overlap": true,
+    "all_records_accounted_for": true,
+    "accepted_count_matches_expected": true,
+    "rejected_count_matches_expected": true,
+    "no_malformed_jsonl": true,
+    "all_accepted_records_have_verified_prs": true,
+    "all_pr_records_have_valid_identity": true,
+    "no_duplicate_prs_within_issue": true,
+    "report_candidate_count_matches": true,
+    "report_accepted_count_matches": true,
+    "report_rejected_count_matches": true,
+    "report_verified_pr_count_matches": true,
+    "report_changed_file_count_matches": true,
+    "report_unprocessed_count_is_zero": true,
+    "all_error_affected_issues_eventually_classified": true
+  },
+  "passed_checks": 19,
+  "failed_checks": 0,
+  "validation_status": "PASS"
+}

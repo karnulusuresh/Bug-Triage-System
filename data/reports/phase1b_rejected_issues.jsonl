@@ -1,0 +1,22 @@
+{"issue_number": 354319, "title": "Backport for CVE-2026-143945", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 354189, "title": "Pinned canvases show the generic preview icon instead of their own icons in the Agents sidebar", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353668, "title": "Remote GitHub Environment connections become read-only after Agents update", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353347, "title": "Jupyter Notebook Cell Options hidden by Copilot Chat window", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353300, "title": "Sandbox Repair: AppArmor diagnostic runs directly into the security confirmation text", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353280, "title": "No questions are asked by handoffPlanner", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353149, "title": "Sharing as Off or GitHub Environments radio buttons is confusing when only GitHub environments are offered", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 353106, "title": "Agent host and copilot-runtime start even though `chat.disableAIFeatures` is true", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352885, "title": "Text rendering becomes partially transparent or dark when editor.experimentalGpuAcceleration is enabled with long Chinese text", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352683, "title": "Agent Host: chat hangs for every session while another session's plugin reload waits on extension-launch consent", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352668, "title": "vscode.allowedHarnesses no longer working", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352637, "title": "VS Code - Remote Code Execution via Unsafe Terminal Completion Labels", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352634, "title": "Sessions list shows the input-needed icon on a session I already read", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352293, "title": "Main editor goes black with editorView Overscan enabled on Windows (1.149.0)", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352215, "title": "aiToolUsage commit-attribution collector passes Windows fsPath to _git.getAuthorEmail in WSL remote → Git: spawn git ENOENT modal", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352203, "title": "Agents window: accessibility help doesn't explain session folders and workspaces", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352202, "title": "Agents window: the New Session composer doesn't follow a renamed workspace", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352201, "title": "Agents window: the workspace picker forgets a recent folder it can't read", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352200, "title": "Agents mode: a new session from the chat-area composer asks to trust only its first folder", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352178, "title": "Broken Link for copilot upgrade", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 352007, "title": "Terminal sandbox can't run commands on Ubuntu 26.04 (bwrap AppArmor profile denies CAP_SYS_ADMIN)", "reason": "no_verified_closing_pr", "errors": []}
+{"issue_number": 351988, "title": "tgrep_excessive_reads", "reason": "no_verified_closing_pr", "errors": []}

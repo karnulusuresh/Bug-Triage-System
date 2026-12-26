@@ -1,0 +1,89 @@
+{
+    "phase": "2F.8",
+    "experiment": "multi_query_retrieval_fusion",
+    "dataset": {
+        "validation_issues": 185,
+        "ground_truth_records": 185,
+        "training_corpus_documents": 740
+    },
+    "configuration": {
+        "model": "BAAI/bge-small-en-v1.5",
+        "candidate_k": 20,
+        "top_k": 5,
+        "rrf_constant": 60,
+        "relevance_repository": "microsoft/vscode"
+    },
+    "methodology": {
+        "recall_aggregation": "macro_average_per_query",
+        "ground_truth_used_for_retrieval": false,
+        "external_repository_files_excluded": true,
+        "rrf_formula": "sum(1 / (rrf_constant + rank)) across title and body rankings"
+    },
+    "relevance_coverage": {
+        "issues_without_exact_matches": 110,
+        "issues_without_subsystem_matches": 27
+    },
+    "empty_queries": 0,
+    "results": {
+        "title_only": {
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.3333333333333333,
+                "mrr_at_5": 0.17644444444444446,
+                "precision_at_5": 0.08800000000000004,
+                "recall_at_5": 0.1575386002886003,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.13513513513513514
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6708860759493671,
+                "mrr_at_5": 0.43322784810126586,
+                "precision_at_5": 0.2645569620253166,
+                "recall_at_5": 0.06570213671117715,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.572972972972973
+            }
+        },
+        "title_plus_body": {
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.32,
+                "mrr_at_5": 0.21600000000000003,
+                "precision_at_5": 0.08533333333333336,
+                "recall_at_5": 0.17609259259259258,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.12972972972972974
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.6835443037974683,
+                "mrr_at_5": 0.43902953586497895,
+                "precision_at_5": 0.27848101265822794,
+                "recall_at_5": 0.08159426536650684,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.5837837837837838
+            }
+        },
+        "title_body_rrf": {
+            "exact_file": {
+                "eligible_queries": 75,
+                "hit_at_5": 0.30666666666666664,
+                "mrr_at_5": 0.19644444444444442,
+                "precision_at_5": 0.0826666666666667,
+                "recall_at_5": 0.1482020741072465,
+                "eligible_query_coverage": 0.40540540540540543,
+                "hit_at_5_all_queries": 0.12432432432432433
+            },
+            "subsystem": {
+                "eligible_queries": 158,
+                "hit_at_5": 0.7088607594936709,
+                "mrr_at_5": 0.43839662447257394,
+                "precision_at_5": 0.24936708860759493,
+                "recall_at_5": 0.06424753547867945,
+                "eligible_query_coverage": 0.8540540540540541,
+                "hit_at_5_all_queries": 0.6054054054054054
+            }
+        }
+    }
+}

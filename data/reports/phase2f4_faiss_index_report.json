@@ -1,0 +1,29 @@
+{
+    "phase": "2F.4",
+    "status": "PASS",
+    "index_type": "IndexFlatIP",
+    "similarity_metric": "cosine_similarity",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "document_count": 740,
+    "embedding_dimension": 384,
+    "embedding_norm_mean": 1.0,
+    "self_similarity": 1.0,
+    "index_file": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\validation_training_faiss.index",
+    "index_metadata_file": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\validation_training_faiss_metadata.json",
+    "source_embeddings": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\validation_training_embeddings.npy",
+    "source_metadata": "D:\\Suresh folders\\MyProjects\\Multi agent bug triage system\\data\\processed\\embeddings\\validation_training_embedding_metadata.jsonl",
+    "validation_queries_loaded": false,
+    "validation_ground_truth_loaded": false,
+    "checks": {
+        "embedding_shape_valid": true,
+        "embedding_values_finite": true,
+        "embeddings_normalized": true,
+        "metadata_count_matches": true,
+        "unique_document_ids": true,
+        "index_reload": true,
+        "index_vector_count": true,
+        "index_dimension": true,
+        "metadata_alignment": true,
+        "self_retrieval": true
+    }
+}

@@ -1,0 +1,572 @@
+{
+    "phase": "1C",
+    "repository": "microsoft/vscode",
+    "planning_date_utc": "2026-12-19",
+    "repository_created_at": "2015-09-03T20:23:38Z",
+    "search_criteria": "repo:microsoft/vscode is:issue is:closed label:bug",
+    "sampling_strategy": "Proportional allocation across adaptive created-date windows",
+    "initial_candidate_target": 4000,
+    "max_results_per_window": 900,
+    "search_requests": 137,
+    "allocation": {
+        "matching_issue_count": 42808,
+        "requested_candidate_target": 4000,
+        "allocated_candidate_target": 4000
+    },
+    "window_count": 69,
+    "unresolved_window_count": 0,
+    "windows": [
+        {
+            "start_date": "2015-09-03",
+            "end_date": "2016-01-09",
+            "matching_issues": 476,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 44
+        },
+        {
+            "start_date": "2016-01-10",
+            "end_date": "2016-03-14",
+            "matching_issues": 690,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2016-03-15",
+            "end_date": "2016-05-17",
+            "matching_issues": 487,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 45
+        },
+        {
+            "start_date": "2016-05-18",
+            "end_date": "2016-07-21",
+            "matching_issues": 796,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 74
+        },
+        {
+            "start_date": "2016-07-22",
+            "end_date": "2016-09-23",
+            "matching_issues": 567,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 53
+        },
+        {
+            "start_date": "2016-09-24",
+            "end_date": "2016-11-27",
+            "matching_issues": 637,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 60
+        },
+        {
+            "start_date": "2016-11-28",
+            "end_date": "2017-01-30",
+            "matching_issues": 749,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 70
+        },
+        {
+            "start_date": "2017-01-31",
+            "end_date": "2017-04-05",
+            "matching_issues": 815,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 76
+        },
+        {
+            "start_date": "2017-04-06",
+            "end_date": "2017-06-08",
+            "matching_issues": 743,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 69
+        },
+        {
+            "start_date": "2017-06-09",
+            "end_date": "2017-08-12",
+            "matching_issues": 812,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 76
+        },
+        {
+            "start_date": "2017-08-13",
+            "end_date": "2017-10-15",
+            "matching_issues": 745,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 70
+        },
+        {
+            "start_date": "2017-10-16",
+            "end_date": "2017-12-19",
+            "matching_issues": 693,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 65
+        },
+        {
+            "start_date": "2017-12-20",
+            "end_date": "2018-02-21",
+            "matching_issues": 541,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 51
+        },
+        {
+            "start_date": "2018-02-22",
+            "end_date": "2018-04-27",
+            "matching_issues": 801,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 75
+        },
+        {
+            "start_date": "2018-04-28",
+            "end_date": "2018-06-30",
+            "matching_issues": 790,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 74
+        },
+        {
+            "start_date": "2018-07-01",
+            "end_date": "2018-09-03",
+            "matching_issues": 807,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 75
+        },
+        {
+            "start_date": "2018-09-04",
+            "end_date": "2018-11-06",
+            "matching_issues": 660,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 62
+        },
+        {
+            "start_date": "2018-11-07",
+            "end_date": "2019-01-10",
+            "matching_issues": 446,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 42
+        },
+        {
+            "start_date": "2019-01-11",
+            "end_date": "2019-03-15",
+            "matching_issues": 683,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2019-03-16",
+            "end_date": "2019-07-22",
+            "matching_issues": 812,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 76
+        },
+        {
+            "start_date": "2019-07-23",
+            "end_date": "2019-09-25",
+            "matching_issues": 481,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 45
+        },
+        {
+            "start_date": "2019-09-26",
+            "end_date": "2019-11-28",
+            "matching_issues": 643,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 60
+        },
+        {
+            "start_date": "2019-11-29",
+            "end_date": "2020-02-01",
+            "matching_issues": 592,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 55
+        },
+        {
+            "start_date": "2020-02-02",
+            "end_date": "2020-04-05",
+            "matching_issues": 686,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2020-04-06",
+            "end_date": "2020-06-09",
+            "matching_issues": 822,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 77
+        },
+        {
+            "start_date": "2020-06-10",
+            "end_date": "2020-08-12",
+            "matching_issues": 596,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 56
+        },
+        {
+            "start_date": "2020-08-13",
+            "end_date": "2020-10-16",
+            "matching_issues": 580,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 54
+        },
+        {
+            "start_date": "2020-10-17",
+            "end_date": "2020-12-19",
+            "matching_issues": 623,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 58
+        },
+        {
+            "start_date": "2020-12-20",
+            "end_date": "2021-02-21",
+            "matching_issues": 552,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 52
+        },
+        {
+            "start_date": "2021-02-22",
+            "end_date": "2021-03-25",
+            "matching_issues": 510,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 48
+        },
+        {
+            "start_date": "2021-03-26",
+            "end_date": "2021-04-26",
+            "matching_issues": 399,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 37
+        },
+        {
+            "start_date": "2021-04-27",
+            "end_date": "2021-05-29",
+            "matching_issues": 434,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 41
+        },
+        {
+            "start_date": "2021-05-30",
+            "end_date": "2021-06-30",
+            "matching_issues": 492,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 46
+        },
+        {
+            "start_date": "2021-07-01",
+            "end_date": "2021-09-02",
+            "matching_issues": 590,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 55
+        },
+        {
+            "start_date": "2021-09-03",
+            "end_date": "2021-11-06",
+            "matching_issues": 605,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 57
+        },
+        {
+            "start_date": "2021-11-07",
+            "end_date": "2022-01-09",
+            "matching_issues": 493,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 46
+        },
+        {
+            "start_date": "2022-01-10",
+            "end_date": "2022-03-15",
+            "matching_issues": 747,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 70
+        },
+        {
+            "start_date": "2022-03-16",
+            "end_date": "2022-05-18",
+            "matching_issues": 635,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 59
+        },
+        {
+            "start_date": "2022-05-19",
+            "end_date": "2022-07-22",
+            "matching_issues": 696,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 65
+        },
+        {
+            "start_date": "2022-07-23",
+            "end_date": "2022-09-24",
+            "matching_issues": 685,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2022-09-25",
+            "end_date": "2022-11-28",
+            "matching_issues": 618,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 58
+        },
+        {
+            "start_date": "2022-11-29",
+            "end_date": "2023-01-31",
+            "matching_issues": 624,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 58
+        },
+        {
+            "start_date": "2023-02-01",
+            "end_date": "2023-04-06",
+            "matching_issues": 663,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 62
+        },
+        {
+            "start_date": "2023-04-07",
+            "end_date": "2023-06-09",
+            "matching_issues": 512,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 48
+        },
+        {
+            "start_date": "2023-06-10",
+            "end_date": "2023-08-13",
+            "matching_issues": 630,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 59
+        },
+        {
+            "start_date": "2023-08-14",
+            "end_date": "2023-10-16",
+            "matching_issues": 615,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 57
+        },
+        {
+            "start_date": "2023-10-17",
+            "end_date": "2023-12-20",
+            "matching_issues": 631,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 59
+        },
+        {
+            "start_date": "2023-12-21",
+            "end_date": "2024-02-22",
+            "matching_issues": 472,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 44
+        },
+        {
+            "start_date": "2024-02-23",
+            "end_date": "2024-04-27",
+            "matching_issues": 529,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 49
+        },
+        {
+            "start_date": "2024-04-28",
+            "end_date": "2024-06-30",
+            "matching_issues": 458,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 43
+        },
+        {
+            "start_date": "2024-07-01",
+            "end_date": "2024-09-03",
+            "matching_issues": 550,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 51
+        },
+        {
+            "start_date": "2024-09-04",
+            "end_date": "2024-11-06",
+            "matching_issues": 575,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 54
+        },
+        {
+            "start_date": "2024-11-07",
+            "end_date": "2025-01-10",
+            "matching_issues": 451,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 42
+        },
+        {
+            "start_date": "2025-01-11",
+            "end_date": "2025-03-15",
+            "matching_issues": 594,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 55
+        },
+        {
+            "start_date": "2025-03-16",
+            "end_date": "2025-05-19",
+            "matching_issues": 501,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 47
+        },
+        {
+            "start_date": "2025-05-20",
+            "end_date": "2025-07-22",
+            "matching_issues": 686,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2025-07-23",
+            "end_date": "2025-08-24",
+            "matching_issues": 514,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 48
+        },
+        {
+            "start_date": "2025-08-25",
+            "end_date": "2025-09-25",
+            "matching_issues": 414,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 39
+        },
+        {
+            "start_date": "2025-09-26",
+            "end_date": "2025-10-27",
+            "matching_issues": 414,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 39
+        },
+        {
+            "start_date": "2025-10-28",
+            "end_date": "2025-11-28",
+            "matching_issues": 706,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 66
+        },
+        {
+            "start_date": "2025-11-29",
+            "end_date": "2025-12-31",
+            "matching_issues": 674,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 63
+        },
+        {
+            "start_date": "2026-01-01",
+            "end_date": "2026-02-01",
+            "matching_issues": 682,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2026-02-02",
+            "end_date": "2026-03-05",
+            "matching_issues": 644,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 60
+        },
+        {
+            "start_date": "2026-03-06",
+            "end_date": "2026-04-06",
+            "matching_issues": 685,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 64
+        },
+        {
+            "start_date": "2026-04-07",
+            "end_date": "2026-05-09",
+            "matching_issues": 543,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 51
+        },
+        {
+            "start_date": "2026-05-10",
+            "end_date": "2026-06-10",
+            "matching_issues": 469,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 44
+        },
+        {
+            "start_date": "2026-06-11",
+            "end_date": "2026-08-13",
+            "matching_issues": 828,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 77
+        },
+        {
+            "start_date": "2026-08-14",
+            "end_date": "2026-10-16",
+            "matching_issues": 818,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 76
+        },
+        {
+            "start_date": "2026-10-17",
+            "end_date": "2026-12-19",
+            "matching_issues": 697,
+            "incomplete_results": false,
+            "requires_secondary_partition": false,
+            "candidate_quota": 65
+        }
+    ]
+}
