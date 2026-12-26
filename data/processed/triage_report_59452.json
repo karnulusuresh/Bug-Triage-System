@@ -1,0 +1,356 @@
+{
+    "issue_number": 59452,
+    "intake": {
+        "issue_number": 59452,
+        "summary": "Horizontal scroll bar in the tree widget overlays the last element, making its content unreadable.",
+        "category": "UI/UX",
+        "component": "unknown",
+        "severity": "low",
+        "symptoms": [
+            "Scroll bar covers the last tree item",
+            "Content of the last element cannot be read"
+        ],
+        "error_messages": [],
+        "keywords": [
+            "horizontal scroll",
+            "tree widget",
+            "explorer",
+            "UI overlay",
+            "scroll bar"
+        ],
+        "missing_information": [
+            "VS Code version",
+            "Operating system",
+            "Exact steps to reproduce (e.g., number of items, settings enabled)",
+            "Screenshots or video"
+        ],
+        "confidence": 0.78,
+        "review_required": true,
+        "review_reason": "Unmapped component candidate: tree-widget"
+    },
+    "investigation": {
+        "issue_number": 59452,
+        "summary": "Investigating why the horizontal scrollbar in the tree view overlays the last element instead of being rendered below it.",
+        "likely_affected_area": "Tree view scroll dimension calculations (TreeView class)",
+        "suspected_files": [
+            {
+                "path": "src/vs/base/parts/tree/browser/treeView.ts",
+                "reason": "Contains logic that adjusts scroll dimensions when horizontal scrolling is enabled.",
+                "evidence": "Patch adds a horizontalScrollHeight of 10px to scrollHeight in both the scrollHeight setter and the scrollTop setter."
+            },
+            {
+                "path": "src/vs/workbench/parts/debug/electron-browser/debugHover.ts",
+                "reason": "Also modifies height calculations to add space for a horizontal scrollbar, indicating a similar problem domain.",
+                "evidence": "Patch changes height calculation to '+ 10' for the horizontal scroll bar."
+            }
+        ],
+        "findings": [
+            "The TreeView class now adds a constant 10px (horizontalScrollHeight) to the scrollable element's scrollHeight when horizontalScrolling is true.",
+            "The same constant is added in the scrollTop setter, potentially affecting the total scrollable area.",
+            "A similar adjustment (+10px) was made in DebugHoverWidget to account for a horizontal scrollbar."
+        ],
+        "hypotheses": [
+            "The hard\u2011coded 10px may not match the actual height of the horizontal scrollbar in all environments, causing the scrollbar to overlap the last tree row.",
+            "Adding the extra height in both the scrollHeight setter and the scrollTop setter could double\u2011count the scrollbar height, leading to an incorrect scrollable area.",
+            "The layout of the tree rows may not be updated after the scroll dimensions are changed, so the last element is not shifted down."
+        ],
+        "confidence": 0.35,
+        "review_required": true,
+        "review_reason": "Evidence shows recent changes to scroll height handling, but it is unclear whether the constant value or the double addition is the root cause of the overlay issue. Further runtime inspection and UI measurements are needed."
+    },
+    "history": {
+        "issue_number": 59452,
+        "search_query": "Horizontal scroll bar in the tree widget overlays the last element, making its content unreadable. UI/UX unknown Investigating why the horizontal scrollbar in the tree view overlays the last element instead of being rendered below it. Tree view scroll dimension calculations (TreeView class) Scroll bar covers the last tree item Content of the last element cannot be read horizontal scroll tree widget explorer UI overlay scroll bar The TreeView class now adds a constant 10px (horizontalScrollHeight) to the scrollable element's scrollHeight when horizontalScrolling is true. The same constant is added in the scrollTop setter, potentially affecting the total scrollable area. A similar adjustment (+10px) was made in DebugHoverWidget to account for a horizontal scrollbar.",
+        "matches": [
+            {
+                "rank": 1,
+                "issue_number": 183607,
+                "title": "`View as a scrollable element` does not display full content",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.711195707321167,
+                "created_at": "2023-05-26T20:25:40Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/183607",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "notebook-output"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 183608,
+                        "repository": "microsoft/vscode",
+                        "title": "use scroll setting variable correctly",
+                        "html_url": "https://github.com/microsoft/vscode/pull/183608",
+                        "merged_at": "2023-05-26T22:38:26Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "extensions/notebook-renderers/src/index.ts",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 1,
+                                "changes": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 2,
+                "issue_number": 275877,
+                "title": "Settings boolean object widget overflows on long entries",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.7098137140274048,
+                "created_at": "2025-11-06T17:37:43Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/275877",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "help wanted",
+                        "settings-editor"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 278884,
+                        "repository": "microsoft/vscode",
+                        "title": "Fix settings boolean widget object overflow",
+                        "html_url": "https://github.com/microsoft/vscode/pull/278884",
+                        "merged_at": "2025-11-26T18:53:39Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/contrib/preferences/browser/media/settingsWidgets.css",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 0,
+                                "changes": 1
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 3,
+                "issue_number": 202665,
+                "title": "Sticky Scroll in Search panel becomes blank on deeply nested results",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.7085750699043274,
+                "created_at": "2024-01-17T13:14:26Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/202665",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "tree-sticky-scroll"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 202675,
+                        "repository": "microsoft/vscode",
+                        "title": "Added incompressible element check in CompressibleStickyScrollDelegate",
+                        "html_url": "https://github.com/microsoft/vscode/pull/202675",
+                        "merged_at": "2024-01-17T17:49:30Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/base/browser/ui/tree/objectTree.ts",
+                                "status": "modified",
+                                "additions": 3,
+                                "deletions": 0,
+                                "changes": 3
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 4,
+                "issue_number": 259884,
+                "title": "The distance between the twistie and checkbox seems too big comparent to the distance between the twistie and the label in the tree",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.6863588094711304,
+                "created_at": "2025-08-05T18:48:28Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/259884",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "polish",
+                        "quick-pick"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 277921,
+                        "repository": "microsoft/vscode",
+                        "title": "Reduce excessive spacing between tree twistie and checkbox",
+                        "html_url": "https://github.com/microsoft/vscode/pull/277921",
+                        "merged_at": "2025-11-19T02:02:15Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/platform/quickinput/browser/media/quickInput.css",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 1,
+                                "changes": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 5,
+                "issue_number": 149638,
+                "title": "Lazy variable evaluation button causes problematic gaps and misalignments between nodes",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.6768372654914856,
+                "created_at": "2022-05-16T12:38:33Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/149638",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "debug"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 149789,
+                        "repository": "microsoft/vscode",
+                        "title": "Fix lazy button layout in debug hover",
+                        "html_url": "https://github.com/microsoft/vscode/pull/149789",
+                        "merged_at": "2022-05-18T03:50:42Z",
+                        "changed_files_count": 2,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/contrib/debug/browser/media/debug.contribution.css",
+                                "status": "modified",
+                                "additions": 13,
+                                "deletions": 10,
+                                "changes": 23
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/debug/browser/media/debugViewlet.css",
+                                "status": "modified",
+                                "additions": 0,
+                                "deletions": 4,
+                                "changes": 4
+                            }
+                        ]
+                    },
+                    {
+                        "number": 150572,
+                        "repository": "microsoft/vscode",
+                        "title": "Fix lazy variables button in debug console",
+                        "html_url": "https://github.com/microsoft/vscode/pull/150572",
+                        "merged_at": "2022-05-27T22:18:04Z",
+                        "changed_files_count": 2,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/contrib/debug/browser/media/repl.css",
+                                "status": "modified",
+                                "additions": 4,
+                                "deletions": 0,
+                                "changes": 4
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/debug/browser/replViewer.ts",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 0,
+                                "changes": 1
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "confidence": 0.7112,
+        "review_required": true,
+        "review_reason": "Historical similarity is supporting evidence, not confirmation of the current bug's root cause."
+    },
+    "ownership": {
+        "issue_number": 59452,
+        "suggested_team": "unknown",
+        "team_key": "unknown",
+        "matched_files": [
+            "src/vs/base/parts/tree/browser/treeView.ts",
+            "src/vs/workbench/parts/debug/electron-browser/debugHover.ts"
+        ],
+        "evidence": [],
+        "confidence": 0.0,
+        "review_required": true,
+        "review_reason": "Investigation files provide conflicting ownership evidence."
+    },
+    "overall_confidence": 0.0,
+    "review_required": true,
+    "review_reasons": [
+        "Bug Intake: Unmapped component candidate: tree-widget",
+        "Code Investigation: Evidence shows recent changes to scroll height handling, but it is unclear whether the constant value or the double addition is the root cause of the overlay issue. Further runtime inspection and UI measurements are needed.",
+        "History Retrieval: Historical similarity is supporting evidence, not confirmation of the current bug's root cause.",
+        "Ownership: Investigation files provide conflicting ownership evidence."
+    ],
+    "recommended_next_steps": [
+        "Review the bug summary and severity.",
+        "Verify the suspected source files.",
+        "Review similar historical bugs and linked PRs.",
+        "Confirm the recommended engineering team.",
+        "Approve the triage decision before taking action."
+    ]
+}

@@ -1,0 +1,358 @@
+{
+    "issue_number": 145687,
+    "intake": {
+        "issue_number": 145687,
+        "summary": "Tree view drag\u2011and\u2011drop includes unexpected text/plain data containing internal tree id",
+        "category": "Tree view drag\u2011and\u2011drop",
+        "component": "unknown",
+        "severity": "low",
+        "symptoms": [],
+        "error_messages": [],
+        "keywords": [
+            "drag and drop",
+            "tree view",
+            "DataTransfer",
+            "text/plain",
+            "vscode"
+        ],
+        "missing_information": [
+            "Desired value for text/plain data",
+            "Whether this behavior is intentional"
+        ],
+        "confidence": 0.73,
+        "review_required": true,
+        "review_reason": "Unmapped component candidate: tree view api"
+    },
+    "investigation": {
+        "issue_number": 145687,
+        "summary": "Investigation of why dragging a tree item yields a `text/plain` mime containing internal tree id instead of a more useful value",
+        "likely_affected_area": "Tree view drag\u2011and\u2011drop handling (CustomTreeViewDragAndDrop in TreeViewPane)",
+        "suspected_files": [
+            {
+                "path": "src/vs/workbench/browser/parts/views/treeView.ts",
+                "reason": "Contains code that manipulates the DataTransfer during a drag operation, specifically clearing the text mime type which directly impacts the `text/plain` data observed in the issue",
+                "evidence": "Patch adds `originalEvent.dataTransfer.clearData(Mimes.text);` in the drag handling sequence"
+            }
+        ],
+        "findings": [
+            "The drag start logic in `treeView.ts` explicitly clears any data under the `Mimes.text` (i.e., `text/plain`) mime type before adding other drag data",
+            "The extension code in the issue sets `text/plain` via the TreeDragAndDropController, but the VS code path may be removing it afterwards"
+        ],
+        "hypotheses": [
+            "The added `clearData(Mimes.text)` call unintentionally removes the `text/plain` value supplied by the extension, leaving only the internal tree identifier that VS code later injects",
+            "The internal tree identifier is set by VS code as a fallback when no `text/plain` data is present, so clearing the mime forces that fallback"
+        ],
+        "confidence": 0.6,
+        "review_required": true,
+        "review_reason": "Only a single modified file is provided; further investigation is needed to confirm the interaction between the extension's drag controller and VS code's drag\u2011and\u2011drop implementation"
+    },
+    "history": {
+        "issue_number": 145687,
+        "search_query": "Tree view drag\u2011and\u2011drop includes unexpected text/plain data containing internal tree id Tree view drag\u2011and\u2011drop unknown Investigation of why dragging a tree item yields a `text/plain` mime containing internal tree id instead of a more useful value Tree view drag\u2011and\u2011drop handling (CustomTreeViewDragAndDrop in TreeViewPane) drag and drop tree view DataTransfer text/plain vscode The drag start logic in `treeView.ts` explicitly clears any data under the `Mimes.text` (i.e., `text/plain`) mime type before adding other drag data The extension code in the issue sets `text/plain` via the TreeDragAndDropController, but the VS code path may be removing it afterwards",
+        "matches": [
+            {
+                "rank": 1,
+                "issue_number": 182449,
+                "title": "Drop files from Explorer to CustomEditor (webview) doesn't work",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.7458889484405518,
+                "created_at": "2023-05-14T19:05:56Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/182449",
+                "labels": {
+                    "component": [
+                        "webview"
+                    ],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "help wanted"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 209211,
+                        "repository": "microsoft/vscode",
+                        "title": "Fixes #182449 : Pressing Shift re-enables webview during Drag and Drop Events",
+                        "html_url": "https://github.com/microsoft/vscode/pull/209211",
+                        "merged_at": "2024-06-19T21:18:45Z",
+                        "changed_files_count": 4,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/contrib/webview/browser/pre/index.html",
+                                "status": "modified",
+                                "additions": 19,
+                                "deletions": 3,
+                                "changes": 22
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/webview/browser/webviewElement.ts",
+                                "status": "modified",
+                                "additions": 16,
+                                "deletions": 1,
+                                "changes": 17
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/webview/browser/webviewMessages.d.ts",
+                                "status": "modified",
+                                "additions": 5,
+                                "deletions": 0,
+                                "changes": 5
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/webview/browser/webviewWindowDragMonitor.ts",
+                                "status": "modified",
+                                "additions": 24,
+                                "deletions": 2,
+                                "changes": 26
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 2,
+                "issue_number": 196252,
+                "title": "Source control cahnges tree folder names rendering",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.704931378364563,
+                "created_at": "2023-10-23T11:30:18Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/196252",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "important",
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [
+                        "regression"
+                    ],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "label-provider"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 196293,
+                        "repository": "microsoft/vscode",
+                        "title": "Revert \"Show Location ranges in used refs file label (#196129)\"",
+                        "html_url": "https://github.com/microsoft/vscode/pull/196293",
+                        "merged_at": "2023-10-23T16:50:37Z",
+                        "changed_files_count": 2,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/browser/labels.ts",
+                                "status": "modified",
+                                "additions": 3,
+                                "deletions": 8,
+                                "changes": 11
+                            },
+                            {
+                                "filename": "src/vs/workbench/contrib/chat/browser/chatListRenderer.ts",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 3,
+                                "changes": 4
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 3,
+                "issue_number": 186306,
+                "title": "Custom tree view looses focussed checkbox on toggle",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.6994403004646301,
+                "created_at": "2023-06-27T10:00:49Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/186306",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [
+                        "accessibility"
+                    ],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "tree-views"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 186906,
+                        "repository": "microsoft/vscode",
+                        "title": "Custom tree view looses focussed checkbox on toggle",
+                        "html_url": "https://github.com/microsoft/vscode/pull/186906",
+                        "merged_at": "2023-07-03T11:29:29Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/workbench/browser/parts/views/treeView.ts",
+                                "status": "modified",
+                                "additions": 81,
+                                "deletions": 71,
+                                "changes": 152
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 4,
+                "issue_number": 146219,
+                "title": "vscode API bug: MarkdownString appendText does not escape tilde",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.693993091583252,
+                "created_at": "2022-03-28T22:53:48Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/146219",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "insiders-released",
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "help wanted",
+                        "markdown-ext"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 146417,
+                        "repository": "microsoft/vscode",
+                        "title": "Include tilde (~) in markdown syntax tokens",
+                        "html_url": "https://github.com/microsoft/vscode/pull/146417",
+                        "merged_at": "2022-12-13T08:50:12Z",
+                        "changed_files_count": 1,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/base/common/htmlContent.ts",
+                                "status": "modified",
+                                "additions": 2,
+                                "deletions": 2,
+                                "changes": 4
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "rank": 5,
+                "issue_number": 59452,
+                "title": "Tree: horizontal scroll covers last element",
+                "repository": "microsoft/vscode",
+                "similarity_score": 0.6870266199111938,
+                "created_at": "2018-09-26T10:48:08Z",
+                "source_url": "https://github.com/microsoft/vscode/issues/59452",
+                "labels": {
+                    "component": [],
+                    "issue_type": [
+                        "bug"
+                    ],
+                    "workflow_status": [
+                        "verified"
+                    ],
+                    "platform_environment": [],
+                    "symptom_or_quality": [],
+                    "packaging_or_release": [],
+                    "review_required": [],
+                    "unknown": [
+                        "good first issue",
+                        "help wanted",
+                        "tree-widget"
+                    ]
+                },
+                "verified_prs": [
+                    {
+                        "number": 63142,
+                        "repository": "microsoft/vscode",
+                        "title": "tree: if horizontal scrolling is enabled leave space for it",
+                        "html_url": "https://github.com/microsoft/vscode/pull/63142",
+                        "merged_at": "2018-11-16T08:23:22Z",
+                        "changed_files_count": 2,
+                        "changed_files": [
+                            {
+                                "filename": "src/vs/base/parts/tree/browser/treeView.ts",
+                                "status": "modified",
+                                "additions": 4,
+                                "deletions": 2,
+                                "changes": 6
+                            },
+                            {
+                                "filename": "src/vs/workbench/parts/debug/electron-browser/debugHover.ts",
+                                "status": "modified",
+                                "additions": 1,
+                                "deletions": 1,
+                                "changes": 2
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "confidence": 0.7459,
+        "review_required": true,
+        "review_reason": "Historical similarity is supporting evidence, not confirmation of the current bug's root cause."
+    },
+    "ownership": {
+        "issue_number": 145687,
+        "suggested_team": "Workbench Team",
+        "team_key": "workbench",
+        "matched_files": [
+            "src/vs/workbench/browser/parts/views/treeView.ts"
+        ],
+        "evidence": [
+            "Decision based on direct code investigation.",
+            "1 file(s) matched the Workbench Team ownership paths.",
+            "Historical PR evidence was not allowed to override investigation evidence."
+        ],
+        "confidence": 1.0,
+        "review_required": true,
+        "review_reason": "Provisional ownership mapping. Human confirmation is required."
+    },
+    "overall_confidence": 0.6,
+    "review_required": true,
+    "review_reasons": [
+        "Bug Intake: Unmapped component candidate: tree view api",
+        "Code Investigation: Only a single modified file is provided; further investigation is needed to confirm the interaction between the extension's drag controller and VS code's drag\u2011and\u2011drop implementation",
+        "History Retrieval: Historical similarity is supporting evidence, not confirmation of the current bug's root cause.",
+        "Ownership: Provisional ownership mapping. Human confirmation is required."
+    ],
+    "recommended_next_steps": [
+        "Review the bug summary, symptoms, and severity.",
+        "Inspect the suspected source files and verify the investigation findings.",
+        "Review retrieved historical issues and their verified PRs as supporting evidence.",
+        "Ask the Workbench Team to confirm the suggested ownership.",
+        "Require human approval before taking any action."
+    ]
+}

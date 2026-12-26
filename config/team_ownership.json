@@ -1,0 +1,66 @@
+
+{
+  "version": "1.0",
+  "repository": "microsoft/vscode",
+  "provisional": true,
+  "teams": {
+    "editor": {
+      "team_name": "Editor Team",
+      "paths": [
+        "src/vs/editor/"
+      ]
+    },
+    "workbench": {
+      "team_name": "Workbench Team",
+      "paths": [
+        "src/vs/workbench/"
+      ]
+    },
+    "terminal": {
+      "team_name": "Terminal Team",
+      "paths": [
+        "src/vs/workbench/contrib/terminal/",
+        "src/vs/platform/terminal/"
+      ]
+    },
+    "extensions": {
+      "team_name": "Extensions Team",
+      "paths": [
+        "extensions/",
+        "src/vs/workbench/api/",
+        "src/vs/platform/extensions/"
+      ]
+    },
+    "debugging": {
+      "team_name": "Debugging Team",
+      "paths": [
+        "src/vs/workbench/contrib/debug/",
+        "src/vs/debug/"
+      ]
+    },
+    "platform": {
+      "team_name": "Platform Team",
+      "paths": [
+        "src/vs/platform/",
+        "src/vs/base/"
+      ]
+    },
+    "source_control": {
+      "team_name": "Source Control Team",
+      "paths": [
+        "src/vs/workbench/contrib/scm/",
+        "extensions/git/"
+      ]
+    }
+  },
+  "routing_policy": {
+    "minimum_confidence": 0.70,
+    "require_human_review": true,
+    "unknown_team_when_evidence_insufficient": true,
+    "use_verified_historical_prs": true,
+    "use_investigation_files": true,
+    "labels_are_supporting_evidence_only": true,
+    "external_repository_paths_are_excluded": true,
+    "read_only": true
+  }
+}
